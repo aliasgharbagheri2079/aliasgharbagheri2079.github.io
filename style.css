@@ -593,16 +593,6 @@ header{background:var(--surface);border-color:var(--line)}
 .hero .actions .action:hover{background:var(--wash);text-decoration:none;border-color:var(--accent)}
 .button:hover,.actions .button:hover{background:var(--hover)}
 .portrait,[data-theme=dark] .portrait{border-color:var(--surface);border-radius:18px}
-.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:0;border-bottom:1px solid var(--line);padding:25px 0}
-.metrics>div{display:flex;flex-direction:column;justify-content:center;padding-left:clamp(16px,2.45vw,36px);border-left:1px solid var(--line)}
-.metrics>div:first-child{padding-left:0;border:0}
-.metrics dt{font-size:15px;font-weight:600;letter-spacing:-.018em}
-.metrics dd,.roles dd{margin:0}
-.metrics dd:first-of-type{order:-1;font-size:32px;line-height:1.24;color:var(--accent);font-weight:660;letter-spacing:-.045em;margin-bottom:3px}
-.metrics dd:last-of-type{font-size:13px;color:var(--soft)}
-.metrics small,.metrics sup{font-size:.58em;letter-spacing:-.02em;display:inline;color:inherit}
-.metrics sup{vertical-align:super;font-size:.53em}
-.metrics small{margin-left:2px}
 .context{margin-top:8px;max-width:83ch}
 .studies{gap:22px;margin:23px 0 38px}
 .highlight,.highlight:nth-child(2){background:var(--surface);border:1px solid var(--edge);border-radius:16px;box-shadow:var(--depth);padding:clamp(20px,2.1vw,28px);transition:border-color .16s}
@@ -714,7 +704,6 @@ summary:hover{text-decoration:underline;text-underline-offset:4px}
 .poster-unavailable span{font-size:11px}
 .base{padding-right:34px}
 @media(max-width:950px){
- .metrics dt{font-size:14px}.metrics dd:last-of-type{font-size:12px}
  .hero .actions{gap:6px 10px}.hero .actions .action{padding-inline:10px}
  .agenda>div:not(.tag,.actions){gap:18px}.examples{gap:12px}.examples article{padding:15px}
  .modelpic,.setup{padding:14px}
@@ -728,8 +717,6 @@ summary:hover{text-decoration:underline;text-underline-offset:4px}
 @media(min-width:761px) and (max-width:900px){
  .hero .actions .button,.hero .actions .action{padding:0 10px;gap:5px}
  .hero .actions a{font-size:13px}
- .metrics>div{padding-left:12px}
- .metrics{align-items:start}
  .highlight h3{min-height:3.8em}
 }
 
@@ -746,12 +733,6 @@ summary:hover{text-decoration:underline;text-underline-offset:4px}
  .hero .actions .button,.hero .actions .action{padding-inline:14px;min-height:44px;font-size:14px}
  .hero .actions .social:nth-child(3){grid-column:1;grid-row:2}
  .hero .actions .social:nth-child(4){grid-column:2;grid-row:2}
- .metrics{padding:20px 0;align-items:stretch}
- .metrics>div{padding:0 0 0 14px;justify-content:start}
- .metrics>div:first-child{padding-left:0}
- .metrics dd:first-of-type{font-size:26px;margin:0}
- .metrics dd:last-of-type{line-height:1.4;margin-top:3px}
- .metrics dt{font-size:13px}
  :root[data-face=inter] h1{font-size:clamp(34px,9vw,42px)}
  :root[data-face=inter] h2{font-size:clamp(25px,6.6vw,29px)}
  :root[data-face=inter] .heading h2{font-size:clamp(21px,5.9vw,28px)}
@@ -851,7 +832,6 @@ summary:hover{text-decoration:underline;text-underline-offset:4px}
 
 /* Keep full-width backgrounds outside the content grid without covering controls. */
 .hero .tag{text-wrap:balance}
-.metrics dd:last-of-type{text-wrap:pretty}
 .jump a:hover{text-decoration:underline;text-underline-offset:5px}
 .ticks button[aria-pressed=true]{text-decoration:none}
 #next .roles{border-top:1px solid var(--line)}
@@ -868,7 +848,6 @@ summary:hover{text-decoration:underline;text-underline-offset:4px}
  .choices label{display:block}
  .choices select{margin-top:3px;font-size:14px}
  .hero .tag{font-size:10px}
- .metrics dd:last-of-type{font-size:12px}
 }
 @media(max-width:350px){
  .choices select{font-size:12px}
@@ -879,14 +858,45 @@ summary:hover{text-decoration:underline;text-underline-offset:4px}
  .hero .actions{gap:4px 10px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
-
-
-@media(max-width:660px){
- .metrics{grid-template-columns:1fr;padding:6px 0}
- .metrics>div{display:grid;grid-template-columns:clamp(92px,26vw,134px) minmax(0,1fr);align-items:center;column-gap:10px;border-left:0;padding:12px 0}
- .metrics>div+div{border-top:1px solid var(--line)}
- .metrics dd:first-of-type{grid-row:1/3;grid-column:1;align-self:center;font-size:clamp(23px,6.45vw,28px);line-height:1.2}
- .metrics dt,.metrics dd:last-of-type{grid-column:2;line-height:1.4}
- .metrics dt{font-size:14px}
- .metrics dd:last-of-type{font-size:12px;margin:2px 0 0}
+.metrics{display:grid;grid-template-columns:29fr 31fr 40fr;align-items:center;margin:0;padding:22px 0;border-bottom:1px solid var(--line);font-size:15px;line-height:1.45}
+.metrics>div{padding-inline:clamp(16px,2.8vw,40px);border-left:1px solid var(--line)}
+.metrics>div:first-child{padding-left:0;border:none}
+.metrics dt{font-weight:610;letter-spacing:-.02em}
+.metrics dd,.roles dd{margin:0}
+.metrics dd{color:var(--soft);font-size:14px;margin-top:4px}
+.metrics dt strong{display:inline-block;font-size:23px;font-weight:660;line-height:1.2;color:var(--accent);letter-spacing:-.04em;vertical-align:baseline;margin-right:4px}
+.metrics .ranks{display:grid;grid-template-columns:auto max-content;gap:6px 12px;padding-right:0;align-items:baseline}
+.ranks dt{font-weight:520;color:var(--muted)}
+.ranks dd{margin:0;white-space:nowrap;font-variant-numeric:tabular-nums}
+.ranks strong{color:var(--accent);font-size:16px;font-weight:650;letter-spacing:-.02em}
+.metrics .denom{font-size:.74em;letter-spacing:-.02em}
+@media(max-width:1030px){
+ .metrics{grid-template-columns:28fr 32fr 40fr;font-size:14px}
+ .metrics>div{padding-inline:16px}
+ .metrics dd{font-size:13px}
+ .metrics dt strong{font-size:21px}
+ .metrics .ranks{gap:6px 8px}
+ .ranks strong{font-size:15px}
+}
+@media(max-width:880px){
+ .metrics{grid-template-columns:1fr 1fr;gap:13px 0;padding:16px 0}
+ .metrics>div:nth-child(2){padding-right:0}
+ .metrics .ranks{grid-column:1/-1;border-left:none;border-top:1px solid var(--line);padding:12px 0 0;grid-template-columns:1fr 1fr;gap:4px 0}
+ .ranks dd{padding-left:16px}
+}
+@media(max-width:520px){
+ .metrics{font-size:13px;align-items:start}
+ .metrics>div{padding-inline:10px}
+ .metrics dt strong{font-size:20px;display:block;margin-bottom:2px}
+ .metrics dd{font-size:12px;margin-top:2px}
+ .metrics .ranks{grid-template-columns:auto max-content;gap:5px 6px}
+ .ranks dd{padding:0;margin:0;font-size:13px}
+ .ranks strong{font-size:14px}
+ .metrics .school{display:none}
+}
+@media(max-width:360px){
+ .metrics>div{padding-inline:5px}
+ .metrics dd{font-size:11.5px}
+ .metrics .ranks{font-size:12px}
+ .ranks dd{font-size:12px}
 }

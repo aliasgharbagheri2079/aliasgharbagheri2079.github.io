@@ -166,15 +166,18 @@ document.addEventListener('DOMContentLoaded',()=>{
   if(!form)return;
   const status=document.getElementById('contact-form-status');
   const submit=document.getElementById('contact-send');
+  const label=submit.querySelector('span') || submit;
+  const readyLabel=label.textContent;
+  form.addEventListener('input',()=>{status.hidden=true});
   form.addEventListener('submit',async(event)=>{
     event.preventDefault();
-    if(!form.reportValidity())return;
+    if(submit.disabled || !form.reportValidity())return;
     status.hidden=true;
     status.textContent='';
     status.className='form-status';
     if(form.elements['_gotcha']?.value){return;}
     submit.disabled=true;
-    submit.textContent='Sending…';
+    label.textContent='Sending…';
     try{
       const response=await fetch(form.action,{
         method:'POST',
@@ -183,13 +186,13 @@ document.addEventListener('DOMContentLoaded',()=>{
       });
       let payload={};
       try{payload=await response.json();}catch(_error){}
-      if(response.ok){
+      if(response.ok && !payload?.errors?.length){
         form.reset();
         status.className='form-status success';
         status.textContent='Your message has been sent. Thank you for getting in touch.';
       }else{
         let message='Your message could not be sent. Please try again or email me directly.';
-        if(Array.isArray(payload.errors) && payload.errors.length){
+        if(Array.isArray(payload?.errors) && payload.errors.length){
           message=payload.errors.map(e=>e.message).filter(Boolean).join(' ') || message;
         }
         status.className='form-status error';
@@ -201,7 +204,7 @@ document.addEventListener('DOMContentLoaded',()=>{
     }finally{
       status.hidden=false;
       submit.disabled=false;
-      submit.textContent='Send Message';
+      label.textContent=readyLabel;
     }
   });
 });

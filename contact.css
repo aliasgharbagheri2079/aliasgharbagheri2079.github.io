@@ -1,0 +1,90 @@
+.reach{max-width:1024px;font-size:16px;line-height:1.6}
+.reach .mailhead{padding:32px 0 24px}
+:root .reach .mailhead h1{font-size:clamp(34px,4vw,48px)}
+.reach .mailhead p{font-size:17px;margin-top:11px;max-width:min(70%,64ch)}
+.mailhead:after{content:"";pointer-events:none;position:absolute;inset:0 calc(50% - 50cqw) 0 66%;z-index:-1;background:var(--accent);opacity:.16;mask:url(contours.svg) center/100% 100% no-repeat}
+.direct-mail,.uni-mail{display:flex;align-items:center;gap:10px;color:var(--accent);flex-wrap:wrap}
+.direct-mail{margin-top:15px}
+.direct-mail a,.uni-mail a{display:inline-flex;align-items:center;min-height:44px;color:var(--accent);text-decoration:none;letter-spacing:-.018em}
+.direct-mail a{font-size:clamp(17px,1.67vw,20px);font-weight:620}
+.reach .copy-mail{color:var(--accent);font-size:13px;font-weight:610;min-width:74px;border:1px solid var(--edge);border-radius:9px;background:var(--surface);padding:0 10px}
+.direct-mail .copy-mail{margin-left:4px}
+.reach .copy-mail:hover{border-color:var(--accent);background:var(--wash)}
+.reach-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(330px,36%);gap:6%;padding:36px 0 40px;align-items:start}
+.reach #contact-form{border:0;background:transparent;padding:0;box-shadow:none}
+:root .reach h2{font-size:clamp(21px,2.1vw,26px);letter-spacing:-.033em;line-height:1.24;margin-bottom:18px}
+.reach .contact-form,.reach .contact-form-grid{gap:16px}
+.reach .contact-form-grid{grid-template-columns:1fr 1fr}
+.reach label{font-size:14px;color:var(--ink)}
+.reach #contact-form :is(input,textarea){border:1px solid var(--field);margin-top:5px;border-radius:9px;background:var(--surface);font-size:16px;padding:10px 13px;line-height:1.5}
+.reach #contact-form :is(input,textarea):hover,.reach #contact-form :is(input,textarea):focus{border-color:var(--accent)}
+.reach textarea{min-height:124px}
+.reach .form-hint{font-size:13px;color:var(--soft)}
+.reach-layout aside{padding-left:clamp(20px,3vw,46px);border-left:1px solid var(--line);min-width:0}
+:root .reach aside h2{margin-bottom:10px;font-size:21px}
+.reach aside p{font-size:15px}
+.uni-mail{gap:8px;margin:4px 0 0}
+.uni-mail a{font-size:15px;font-weight:540}
+.reach .uni-mail .copy-mail{min-width:64px;font-size:13px;padding:0 6px;background:var(--wash);border-color:transparent}
+.reach .uni-mail .copy-mail:hover{border-color:var(--accent)}
+.networks{padding-top:23px;margin-top:24px;border-top:1px solid var(--line)}
+.networks a{display:flex;align-items:center;gap:10px;min-height:45px;text-decoration:none;font-size:15px;font-weight:550}
+.networks a svg:last-child{margin-left:auto;width:16px;height:16px;color:var(--soft)}
+.reach a:hover{text-decoration:underline;color:var(--ink)}
+.reach ~ footer{margin-top:auto}
+.reach ~ footer .wrap{max-width:1024px}
+.reach ~ footer .base{border:0;padding-right:0}
+body:has(main.reach){display:flex;flex-direction:column;min-height:100dvh}
+body:has(main.reach) .reach{margin-block:0}
+@media(max-width:970px){
+ .reach-layout{gap:4%;grid-template-columns:minmax(0,1fr) 322px}
+ .reach-layout aside{padding-left:18px}
+ .uni-mail a{font-size:14px}
+}
+@media(max-width:820px){
+ .reach .mailhead{padding:23px 0 19px}
+ .reach .mailhead p{max-width:64ch;font-size:16px}
+ .mailhead:after{display:none}
+ .direct-mail{margin-top:11px}
+ .reach-layout{display:block;padding:25px 0}
+ .reach-layout aside{padding:24px 0 0;border:0;border-top:1px solid var(--line);margin-top:26px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:5%}
+ .networks{border:0;padding:0;margin:0}
+ .reach ~ footer .base{padding:12px 0}
+}
+@media(max-width:620px){
+ .reach-layout aside{display:block;padding-top:22px;margin-top:22px}
+ .networks{border-top:1px solid var(--line);padding-top:20px;margin-top:17px}
+ .networks a{display:inline-flex;padding-right:17px;font-size:14px;gap:6px}
+ .networks a:last-child{padding-right:0}
+ .networks a svg:last-child{display:none}
+ .reach .contact-form-grid{grid-template-columns:1fr;gap:12px}
+ .reach .contact-form{gap:12px}
+ .reach .contact-form-bottom{gap:8px 12px}
+ .reach .form-hint{font-size:12px}
+ .reach #contact-send{font-size:14px;padding:0 16px}
+ .reach textarea{min-height:108px}
+ .reach .direct-mail{gap:8px}
+ .reach .direct-mail .copy-mail{margin-left:auto}
+ .uni-mail{justify-content:space-between}
+ .reach .copy-mail{min-width:64px;padding:0 6px}
+ .reach ~ footer .base span{flex:1 1 auto}
+}
+@media(max-width:380px){
+ .direct-mail svg{display:none}
+ .direct-mail a{font-size:16px}
+ .networks a{padding-right:12px}
+ .reach .uni-mail a{font-size:13px}
+ .reach .contact-form-bottom{gap:9px}
+}
+@media(max-width:352px){
+ .reach-layout aside .uni-mail{gap:2px}
+ .networks a{display:flex}
+ .networks a svg:last-child{display:block}
+ .reach #contact-send{width:100%}
+ .reach .form-hint{margin:auto}
+}
+
+.reach .form-status{padding:10px 14px;border-radius:8px;background:var(--wash);color:var(--ink);line-height:1.5}
+.reach .form-status.error{border-left:3px solid var(--secondary)}
+.reach .form-status.success{border-left:3px solid var(--accent)}
+.reach input,.reach textarea{scroll-margin-top:16px}

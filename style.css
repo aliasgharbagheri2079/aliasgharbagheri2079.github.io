@@ -901,3 +901,17 @@ summary:hover{text-decoration:underline;text-underline-offset:4px}
  .metrics .ranks{font-size:12px}
  .ranks dd{font-size:12px}
 }
+
+/* Keep both model names paired with their reported values, including at narrow widths. */
+.sparkgrid {grid-template-columns:minmax(0, 1fr) minmax(237px, 55%);gap:5%}
+.spark .row {display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:center;font-size:13px}
+.spark .row strong {font-variant-numeric:tabular-nums;white-space:nowrap}
+.splot>div {font-size:13px}
+.highlight {container-type:inline-size}
+.highlight .tag,.publication .tag {text-wrap:balance}
+@container (max-width:390px) {
+ .sparkgrid {display:block}
+ .sparkgrid .splot {display:none}
+ .spark .row {font-size:13px}
+ .spark .row+.row {margin-top:12px}
+}

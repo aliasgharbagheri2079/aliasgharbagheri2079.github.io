@@ -17,14 +17,13 @@
 .favorite summary:after{content:"+";font-size:19px;line-height:1}
 .favorite details[open] summary:after{content:"−"}
 .picks{border-block:1px solid var(--line);margin:3px 0 12px;padding:0;max-width:none;list-style:none}
-.picks li{margin:0;display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:12px;align-items:center;padding:4px 0 12px}
+.picks li{margin:0;display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:12px;align-items:center;padding:4px 0}
 .picks li+li{border-top:1px solid var(--line)}
 .picks a{color:var(--accent);display:inline-flex;gap:6px;align-items:center;font-size:15px;letter-spacing:-.016em;line-height:1.32;font-weight:600;text-decoration:none;min-height:44px;width:fit-content}
 .picks a:hover,.leisure .back:hover{text-decoration:underline;color:var(--ink)}
 .picks a svg{width:14px;height:14px}
 .picks small{color:var(--soft);font-size:13px;font-variant-numeric:tabular-nums}
 .picks b{color:var(--ink)}
-.picks p{font-size:14px;line-height:1.5;grid-column:1/-1;margin:0}
 .leisure .return{border-top:1px solid var(--line);padding:11px 0}
 .leisure .back{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;min-height:44px;text-decoration:none}
 .leisure ~ footer{margin-top:auto}
@@ -47,7 +46,6 @@ body:has(main.leisure) .leisure{margin-block:0}
  .leisure .sketch{width:55px}
  .favorite p{font-size:15.5px;line-height:1.58}
  .favorite details{margin-top:1px}
- .picks p{font-size:14px}
  .favorite .picks small{font-size:12px}
  .leisure ~ footer .base{padding:10px 0}
 }

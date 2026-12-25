@@ -1,24 +1,24 @@
 Study,Table,Test,Condition,Model,Accuracy (%)
-ICEE 2026,II,Amplitude reduction with noise,Clean,GRU + attention,97.57
-ICEE 2026,II,Amplitude reduction with noise,10%,GRU + attention,96.83
-ICEE 2026,II,Amplitude reduction with noise,20%,GRU + attention,96.07
-ICEE 2026,II,Amplitude reduction with noise,50%,GRU + attention,88.11
-ICEE 2026,II,Amplitude reduction with noise,80%,GRU + attention,65.19
-ICEE 2026,II,Amplitude reduction with noise,Clean,CNN + attention,98.23
-ICEE 2026,II,Amplitude reduction with noise,10%,CNN + attention,95.49
-ICEE 2026,II,Amplitude reduction with noise,20%,CNN + attention,81.21
-ICEE 2026,II,Amplitude reduction with noise,50%,CNN + attention,40.56
-ICEE 2026,II,Amplitude reduction with noise,80%,CNN + attention,27.19
-ICEE 2026,II,Amplitude reduction with noise,Clean,GRU,95.44
-ICEE 2026,II,Amplitude reduction with noise,10%,GRU,95.63
-ICEE 2026,II,Amplitude reduction with noise,20%,GRU,94.80
-ICEE 2026,II,Amplitude reduction with noise,50%,GRU,78.77
-ICEE 2026,II,Amplitude reduction with noise,80%,GRU,49.73
-ICEE 2026,II,Amplitude reduction with noise,Clean,CNN,94.07
-ICEE 2026,II,Amplitude reduction with noise,10%,CNN,90.06
-ICEE 2026,II,Amplitude reduction with noise,20%,CNN,75.30
-ICEE 2026,II,Amplitude reduction with noise,50%,CNN,43.90
-ICEE 2026,II,Amplitude reduction with noise,80%,CNN,29.21
+ICEE 2026,II,Amplitude test - simulated fatigue level,Clean,GRU + attention,97.57
+ICEE 2026,II,Amplitude test - simulated fatigue level,10%,GRU + attention,96.83
+ICEE 2026,II,Amplitude test - simulated fatigue level,20%,GRU + attention,96.07
+ICEE 2026,II,Amplitude test - simulated fatigue level,50%,GRU + attention,88.11
+ICEE 2026,II,Amplitude test - simulated fatigue level,80%,GRU + attention,65.19
+ICEE 2026,II,Amplitude test - simulated fatigue level,Clean,CNN + attention,98.23
+ICEE 2026,II,Amplitude test - simulated fatigue level,10%,CNN + attention,95.49
+ICEE 2026,II,Amplitude test - simulated fatigue level,20%,CNN + attention,81.21
+ICEE 2026,II,Amplitude test - simulated fatigue level,50%,CNN + attention,40.56
+ICEE 2026,II,Amplitude test - simulated fatigue level,80%,CNN + attention,27.19
+ICEE 2026,II,Amplitude test - simulated fatigue level,Clean,GRU,95.44
+ICEE 2026,II,Amplitude test - simulated fatigue level,10%,GRU,95.63
+ICEE 2026,II,Amplitude test - simulated fatigue level,20%,GRU,94.80
+ICEE 2026,II,Amplitude test - simulated fatigue level,50%,GRU,78.77
+ICEE 2026,II,Amplitude test - simulated fatigue level,80%,GRU,49.73
+ICEE 2026,II,Amplitude test - simulated fatigue level,Clean,CNN,94.07
+ICEE 2026,II,Amplitude test - simulated fatigue level,10%,CNN,90.06
+ICEE 2026,II,Amplitude test - simulated fatigue level,20%,CNN,75.30
+ICEE 2026,II,Amplitude test - simulated fatigue level,50%,CNN,43.90
+ICEE 2026,II,Amplitude test - simulated fatigue level,80%,CNN,29.21
 ICEE 2026,IV,Spectral cutoff,Clean,GRU + attention,97.57
 ICEE 2026,IV,Spectral cutoff,220 Hz,GRU + attention,93.59
 ICEE 2026,IV,Spectral cutoff,170 Hz,GRU + attention,91.70

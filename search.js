@@ -5,9 +5,14 @@ window.portfolioIndex = [
     "PhD applicant in AI for healthcare and biomedical signal processing. I study EEG and surface EMG to improve movement recognition in wearable rehabilitation systems."
   ],
   [
+    "CV.pdf?v=21",
+    "Curriculum vitae (PDF)",
+    "CV resume résumé academic curriculum vitae download"
+  ],
+  [
     "index.html#interests",
-    "PhD research directions",
-    "wearables wearable rehabilitation AI healthcare multimodal self-supervised learning adaptation calibration BCI brain computer interface neural decoding physiological time series research interests"
+    "Research interests",
+    "PhD wearable biosignals rehabilitation AI healthcare multimodal learning neural decoding brain muscle movement visual processing assistive devices"
   ],
   [
     "projects.html",
@@ -17,12 +22,12 @@ window.portfolioIndex = [
   [
     "projects.html#research-1",
     "EEG and sEMG fusion",
-    "Master thesis attention gesture brain EEG EMG CNN wavelet coherence ICA"
+    "Master thesis attention gesture brain EEG EMG CNN wavelet coherence ICA 512 Hz 128 samples 250 ms overlap 50% thesis ICBME"
   ],
   [
     "projects.html#research-2",
     "Fatigue robustness",
-    "GRU CNN sEMG amplitude spectral tilt gesture muscle"
+    "GRU CNN sEMG amplitude spectral tilt gesture muscle 250 ms 500 samples ICEE"
   ],
   [
     "projects.html#research-3",
@@ -31,8 +36,8 @@ window.portfolioIndex = [
   ],
   [
     "projects.html#next",
-    "Limitations and next experiments",
-    "new users wearable calibration validation electrode displacement"
+    "Study limitations",
+    "held-out blocks clinical use new users simulated fatigue within participants selection training"
   ],
   [
     "projects.html#code",
@@ -42,27 +47,27 @@ window.portfolioIndex = [
   [
     "projects.html#results-1",
     "Fusion results · ICBME",
-    "compare models gesture accuracy amplitude spectral tilt data graphs results 92.45 89.78 88.46 86.10 78.05 91.58 87.87 86.52 81.86 72.50 89.18 86.21 84.56 79.82 66.24 88.94 86.28 85.02 74.52 39.82 86.08 84.98 83.80 71.60 36.80 92.45 88.92 85.21 80.72 75.46 91.58 85.74 82.94 77.47 66.71 89.18 83.76 80.11 72.19 63.74 88.94 84.62 77.00 64.94 47.44 86.08 81.74 75.65 63.56 43.18"
+    "compare models gesture accuracy amplitude spectral tilt data graphs results 92.45 89.78 88.46 86.10 78.05 91.58 87.87 86.52 81.86 72.50 89.18 86.21 84.56 79.82 66.24 88.94 86.28 85.02 74.52 39.82 86.08 84.98 83.80 71.60 36.80 92.45 88.92 85.21 80.72 75.46 91.58 85.74 82.94 77.47 66.71 89.18 83.76 80.11 72.19 63.74 88.94 84.62 77.00 64.94 47.44 86.08 81.74 75.65 63.56 43.18 70 Hz 120 Hz 170 Hz 220 Hz spectral cutoff"
   ],
   [
     "projects.html#results-2",
     "sEMG results · ICEE",
-    "compare models gesture accuracy amplitude spectral tilt data graphs results 97.57 96.83 96.07 88.11 65.19 98.23 95.49 81.21 40.56 27.19 95.44 95.63 94.80 78.77 49.73 94.07 90.06 75.30 43.90 29.21 97.57 93.59 91.70 89.05 84.58 98.23 71.50 66.91 62.20 57.16 95.44 86.07 83.97 81.52 78.23 94.07 67.01 61.58 57.73 53.81"
+    "compare models gesture accuracy amplitude spectral tilt data graphs results 97.57 96.83 96.07 88.11 65.19 98.23 95.49 81.21 40.56 27.19 95.44 95.63 94.80 78.77 49.73 94.07 90.06 75.30 43.90 29.21 97.57 93.59 91.70 89.05 84.58 98.23 71.50 66.91 62.20 57.16 95.44 86.07 83.97 81.52 78.23 94.07 67.01 61.58 57.73 53.81 70 Hz 120 Hz 170 Hz 220 Hz spectral cutoff"
   ],
   [
     "publications.html#paper-icee",
     "Fatigue-Resistant s-EMG Hand Gesture Recognition with Lightweight Recurrent–Attention Networks",
-    "publication author Aliasghar Bagheri Tirtashi Mehran Jahed citation BibTeX 2026 icee 10.1109/ICEE70628.2026.11710601"
+    "publication author Aliasghar Bagheri Tirtashi Mehran Jahed citation BibTeX 2026 icee 10.1109/ICEE70628.2026.11710601 published 517 522"
   ],
   [
     "publications.html#paper-icbme",
     "Robust EEG–sEMG Fusion for Hand Gesture Recognition Using Cross-Attention",
-    "publication author Aliasghar Bagheri Tirtashi Mehran Jahed citation BibTeX 2026 icbme "
+    "publication author Aliasghar Bagheri Tirtashi Mehran Jahed citation BibTeX 2026 icbme accepted oral presentation"
   ],
   [
     "publications.html",
     "Publications",
-    "Conference papers, study summaries, supplementary results, citations and illustrative code."
+    "Conference papers, IEEE citations and BibTeX"
   ],
   [
     "about.html#education",
@@ -82,17 +87,17 @@ window.portfolioIndex = [
   [
     "about.html#skills",
     "Research skills",
-    "Research skills I synchronized EEG and surface EMG recordings, selected channels using wavelet coherence and built attention models in TensorFlow and Keras. I tested how well the models handled simulated fatigue. View my two first-author papers sEMG technical skills signal processing"
+    "Research skills I synchronized EEG and surface EMG recordings, used wavelet coherence to select EEG channels and built attention models in TensorFlow and Keras. I tested the models under simulated signal changes. View my two first-author papers"
   ],
   [
     "about.html#work",
     "Industry experience",
-    "Industry experience Applied AI & Data Scientist · Peekage Sep 2026 – present · Remote I build AI tools for customer research and analyze patterns in customer behavior. Earlier roles at Okala and TapsiFood Customer Support Data Analyst · Okala Jan – Sep 2026 · Tehran I analyzed support demand and service performance to inform staffing forecasts. Data Analyst · Okala Mar – Oct 2024 · Tehran I built call center dashboards and tracked service performance. Data Analyst · TapsiFood Mar – Oct 2024 · Tehran I analyzed customer support trends and reported performance indicators. professional experience"
+    "Industry experience Applied AI and data analysis My work at Peekage has involved implementing AI platforms and analyzing customer data. Experience at Okala and TapsiFood Okala I built call center dashboards and analyzed support demand and service performance to inform staffing forecasts. TapsiFood I analyzed customer support trends and reported performance indicators."
   ],
   [
     "about.html",
     "About",
-    "About me I started by studying tiny eye movements in rodents. At Sharif, I designed and ran a study to recognize hand gestures from brain and muscle signals. For my PhD, I want to find out how wearable rehabilitation devices can adapt to a new user with less calibration. Bioelectric engineering education academic honors teaching research skills applied AI industry experience"
+    "About me Sharif University of Technology University of Tehran microsaccades education teaching industry experience head TA biomedical engineering"
   ],
   [
     "beyond.html",
@@ -117,7 +122,7 @@ window.portfolioIndex = [
   [
     "contact.html",
     "Contact",
-    "Contact Aliasghar Bagheri Tirtashi by email, message, LinkedIn, GitHub or Google Scholar."
+    "Contact Aliasghar Bagheri Tirtashi by email, message, LinkedIn, GitHub or Google Scholar. bagheriali842@gmail.com aliasghar.bagheri79@sharif.edu"
   ],
   [
     "contact.html#contact-form",

@@ -10,4 +10,4 @@ Three independent Python and notebook demonstrations use synthetic data. Each di
 - [Fatigue simulation](semg-fatigue-robustness/)
 - [Signal processing](biosignal-processing-toolkit/)
 
-Inter and Source Serif 4 are bundled under the SIL Open Font License. Indigo and Inter are the site defaults. Remote gallery images are loaded from their original providers.
+Inter and Source Serif 4 are bundled under the SIL Open Font License. Indigo and Inter are the site defaults. Beyond research uses inline SVG illustrations and links to IMDb and Spotify.

@@ -100,9 +100,19 @@ window.portfolioIndex = [
     "Films, television series and Persian music I enjoy."
   ],
   [
-    "beyond.html#gallery",
-    "Movies, TV series and Persian music",
-    "cinema television ratings artists Inglourious Basterds Gone Girl Se7en Past Lives The Social Network The Big Bang Theory Young Sheldon Sherlock How I Met Your Mother Dexter Shrinking Homayoun Shajarian Arman Garshasbi Alireza Ghorbani"
+    "beyond.html#list-music",
+    "Persian music on Spotify",
+    "artists Homayoun Shajarian Arman Garshasbi Alireza Ghorbani"
+  ],
+  [
+    "beyond.html#list-movies",
+    "Favorite films and ratings",
+    "cinema movies IMDb Inglourious Basterds Gone Girl Se7en Past Lives The Social Network"
+  ],
+  [
+    "beyond.html#list-series",
+    "Favorite TV series and ratings",
+    "television IMDb The Big Bang Theory Sheldon Cooper Young Sheldon Sherlock How I Met Your Mother Dexter Shrinking"
   ],
   [
     "contact.html",

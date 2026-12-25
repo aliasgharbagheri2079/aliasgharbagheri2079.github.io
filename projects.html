@@ -14,7 +14,7 @@
 <link rel="preload" href="inter.woff2" as="font" type="font/woff2" crossorigin>
 <meta name="theme-color" content="#fdfdfc">
 <script>try{document.documentElement.dataset.theme=localStorage.getItem('aliasghar-reading-mode')||'light'}catch{}</script>
-<link rel="stylesheet" href="style.css?v=3"><script defer src="search.js?v=3"></script><script defer src="site.js?v=3"></script>
+<link rel="stylesheet" href="style.css?v=4"><script defer src="search.js?v=4"></script><script defer src="site.js?v=4"></script>
 </head><body id="top">
 <a class="skip" href="#main-content">Skip to content</a>
 <header>
@@ -24,7 +24,7 @@
 </nav>
 <div class="tools">
 <button id="open" aria-label="Search portfolio" title="Search (/)"><svg class="icon search" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 10.5a6.5 6.5 0 1 0-13 0 6.5 6.5 0 1 0 13 0ZM16 16l5 5"/></svg></button>
-<button id="theme" aria-label="Toggle theme"><svg class="icon moon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14A9 9 0 0 1 10 3.5 9 9 0 1 0 20.5 14Z"/></svg><svg class="icon sun" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 12a4 4 0 1 0-8 0 4 4 0 1 0 8 0M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5M17.5 17.5 19 19M5 19l1.5-1.5M17.5 6.5 19 5"/></svg></button><a href="CV.pdf" target="_blank" rel="noopener" class="smallcv">CV <svg class="icon out" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+<button id="theme" aria-label="Toggle theme"><svg class="icon moon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14A9 9 0 0 1 10 3.5 9 9 0 1 0 20.5 14Z"/></svg><svg class="icon sun" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 12a4 4 0 1 0-8 0 4 4 0 1 0 8 0M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5M17.5 17.5 19 19M5 19l1.5-1.5M17.5 6.5 19 5"/></svg></button><a href="CV.pdf?v=4" target="_blank" rel="noopener" class="smallcv">CV <svg class="icon out" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
 </div>
 </header>
 <dialog aria-label="Search portfolio">
@@ -37,18 +37,20 @@
 <main id="main-content" class="wrap" tabindex="-1">
 <div class="pagehead">
 <h1>Research</h1>
-<p>I study how changes in brain and muscle signals affect movement recognition. My earlier work focused on eye movements and visual processing.</p>
+<p>I study how the nervous system guides movement. My work began with tiny eye movements and now focuses on the signals we use to move our hands.</p>
 <nav aria-label="On this page"><a href="#research-1" class="">EEG–sEMG fusion</a><a href="#research-2" class="">Fatigue robustness</a><a href="#research-3" class="">Microsaccades</a>
 </nav></div>
 <article class="study" id="research-1">
-<div class="tag">Master’s thesis · 2024–2026</div>
-<h2>Combining EEG and sEMG for gesture recognition</h2>
+<div class="tag">Master’s thesis · Sharif University of Technology · 2024–2026</div>
+<h2>Reading a hand movement from two signals</h2>
 <div class="split">
 <div>
-<h3>Can a model still recognize hand gestures when muscle signals weaken?</h3>
-<p>I built a model that combines electrical activity from the scalp (EEG) and forearm muscles (sEMG). It learns how the two signals relate when a person makes one of four hand or wrist gestures.</p>
-<details><summary>Acquisition and preprocessing</summary>
-<p>I synchronized the recordings, reduced EEG artifacts with independent component analysis and used wavelet coherence for channel selection. Separate convolutional networks encoded each signal before attention and fusion.</p>
+<h3>Can the brain signal help when muscle activity fades?</h3>
+<p>A person can intend to close their hand even when the electrical signal at the forearm is weak. I wanted to know whether scalp recordings could help a gesture classifier in that situation.</p>
+<p>With Prof. Mehran Jahed, I designed the experiment and recorded eight healthy adults as they made a fist, opened their hand, flexed their wrist and extended it. I built the processing pipeline and models, evaluated them and wrote the first-author papers.</p>
+<details><summary>From 38 recorded channels to six model inputs</summary>
+<p>I recorded 32 EEG channels at 512 Hz with a g.tec system and six surface EMG channels at 2,000 Hz with Noraxon. After filtering and reducing EEG artifacts with independent component analysis, I resampled sEMG to 512 Hz. Event markers aligned the two seconds after each cue.</p>
+<p>I selected three forearm muscles by activation and ranked candidate EEG channels by wavelet coherence with those muscles. F7, FC6 and C3 had the highest average coherence.</p>
 </details></div>
 <figure class="signals"><figcaption>Example recordings</figcaption>
 <div class="trace"><strong>EEG</strong><svg viewBox="0 0 400 60" preserveAspectRatio="none" aria-hidden="true"><polyline points="0.0,34.4 1.3,35.0 2.5,26.6 3.8,23.4 5.0,22.6 6.3,22.4 7.5,32.6 8.8,35.8 10.0,40.2 11.3,43.0 12.5,41.2 13.8,38.6 15.0,33.8 16.3,32.2 17.6,39.2 18.8,32.8 20.1,34.8 21.3,35.8 22.6,32.0 23.8,38.8 25.1,41.2 26.3,36.2 27.6,36.2 28.8,40.2 30.1,41.8 31.3,37.6 32.6,41.4 33.9,44.4 35.1,46.8 36.4,48.6 37.6,44.2 38.9,44.2 40.1,47.4 41.4,44.0 42.6,42.8 43.9,47.8 45.1,42.6 46.4,40.2 47.6,41.8 48.9,38.6 50.2,31.6 51.4,24.0 52.7,20.8 53.9,23.0 55.2,26.6 56.4,30.0 57.7,33.0 58.9,38.8 60.2,39.6 61.4,37.2 62.7,37.4 63.9,36.8 65.2,35.8 66.5,39.2 67.7,39.8 69.0,37.2 70.2,41.4 71.5,43.6 72.7,45.4 74.0,49.2 75.2,41.4 76.5,41.4 77.7,39.6 79.0,38.0 80.3,40.2 81.5,40.6 82.8,43.4 84.0,44.4 85.3,42.6 86.5,44.6 87.8,47.8 89.0,46.4 90.3,42.0 91.5,42.2 92.8,45.2 94.0,39.8 95.3,38.6 96.6,36.8 97.8,34.4 99.1,30.4 100.3,32.4 101.6,29.4 102.8,19.4 104.1,20.6 105.3,18.2 106.6,18.6 107.8,20.0 109.1,21.0 110.3,17.8 111.6,24.0 112.9,29.0 114.1,32.2 115.4,31.0 116.6,24.8 117.9,26.4 119.1,25.0 120.4,22.6 121.6,28.0 122.9,19.6 124.1,11.4 125.4,17.8 126.6,19.0 127.9,11.4 129.2,10.0 130.4,12.2 131.7,14.2 132.9,18.8 134.2,18.8 135.4,13.6 136.7,15.4 137.9,21.8 139.2,23.6 140.4,23.6 141.7,22.6 142.9,20.4 144.2,17.2 145.5,17.6 146.7,21.4 148.0,14.4 149.2,13.4 150.5,9.0 151.7,7.4 153.0,12.8 154.2,15.2 155.5,19.0 156.7,27.4 158.0,28.2 159.2,31.2 160.5,28.4 161.8,29.8 163.0,30.6 164.3,31.4 165.5,32.2 166.8,31.0 168.0,30.4 169.3,28.6 170.5,28.6 171.8,25.2 173.0,28.2 174.3,27.8 175.5,21.6 176.8,12.6 178.1,7.4 179.3,4.0 180.6,7.0 181.8,12.2 183.1,10.4 184.3,8.4 185.6,8.4 186.8,9.4 188.1,15.8 189.3,16.0 190.6,19.2 191.8,18.0 193.1,16.2 194.4,23.2 195.6,23.6 196.9,23.0 198.1,29.4 199.4,28.6 200.6,28.0 201.9,25.8 203.1,18.8 204.4,19.6 205.6,15.8 206.9,18.6 208.2,27.6 209.4,24.2 210.7,27.0 211.9,29.2 213.2,31.2 214.4,29.2 215.7,25.6 216.9,26.6 218.2,26.6 219.4,30.6 220.7,32.0 221.9,30.2 223.2,29.2 224.5,25.6 225.7,26.6 227.0,24.2 228.2,25.6 229.5,24.2 230.7,24.8 232.0,25.4 233.2,28.6 234.5,32.0 235.7,33.2 237.0,33.6 238.2,32.0 239.5,36.8 240.8,40.8 242.0,37.6 243.3,32.4 244.5,29.6 245.8,26.6 247.0,32.8 248.3,33.2 249.5,31.8 250.8,33.0 252.0,32.0 253.3,31.6 254.5,33.8 255.8,32.8 257.1,33.0 258.3,31.4 259.6,31.2 260.8,34.0 262.1,35.4 263.3,31.0 264.6,27.4 265.8,22.4 267.1,24.2 268.3,33.0 269.6,32.4 270.8,29.0 272.1,31.4 273.4,32.2 274.6,32.8 275.9,38.4 277.1,34.2 278.4,33.4 279.6,34.2 280.9,33.2 282.1,32.2 283.4,24.8 284.6,21.0 285.9,28.0 287.1,28.2 288.4,25.0 289.7,20.8 290.9,23.6 292.2,21.4 293.4,19.4 294.7,26.0 295.9,30.8 297.2,32.4 298.4,33.4 299.7,26.4 300.9,23.2 302.2,27.0 303.4,27.6 304.7,24.4 306.0,24.8 307.2,36.6 308.5,35.4 309.7,39.8 311.0,44.2 312.2,43.4 313.5,39.8 314.7,40.4 316.0,43.6 317.2,45.8 318.5,42.2 319.7,41.2 321.0,43.4 322.3,41.2 323.5,35.6 324.8,39.0 326.0,38.8 327.3,42.8 328.5,48.2 329.8,49.0 331.0,46.6 332.3,46.4 333.5,44.8 334.8,45.2 336.1,47.4 337.3,44.6 338.6,41.4 339.8,38.2 341.1,36.2 342.3,36.0 343.6,34.8 344.8,34.6 346.1,36.6 347.3,41.6 348.6,46.0 349.8,44.8 351.1,45.8 352.4,42.4 353.6,36.8 354.9,41.8 356.1,46.8 357.4,42.2 358.6,41.4 359.9,43.6 361.1,41.4 362.4,43.2 363.6,46.2 364.9,44.6 366.1,43.6 367.4,41.8 368.7,44.6 369.9,48.4 371.2,48.8 372.4,51.4 373.7,56.0 374.9,52.8 376.2,41.8 377.4,44.0 378.7,46.4 379.9,40.6 381.2,35.2 382.4,34.0 383.7,34.0 385.0,31.6 386.2,30.4 387.5,29.8 388.7,35.2 390.0,31.2 391.2,33.2 392.5,38.4 393.7,39.0 395.0,46.0 396.2,48.6 397.5,48.4 398.7,50.0 400.0,39.2" fill="none" stroke="currentColor" stroke-width="1.4" vector-effect="non-scaling-stroke"/></svg></div>
@@ -60,35 +62,104 @@
 <h3>Fusion architecture</h3>
 <div class="flow">
 <div class="pair">
-<button data-note="A convolutional network extracts features from the filtered brain recordings." aria-pressed="true">EEG encoder</button>
-<button data-note="A separate network extracts features from six channels of muscle activity." aria-pressed="false">sEMG encoder</button></div><span class="flowarrow" aria-hidden="true">→</span>
+<button data-note="A one-dimensional convolutional network extracts features from three selected EEG channels (F7, FC6 and C3)." aria-pressed="true">EEG encoder</button>
+<button data-note="A separate network reads three selected forearm muscles from the six recorded channels." aria-pressed="false">sEMG encoder</button></div><span class="flowarrow" aria-hidden="true">→</span>
 <button data-note="Each stream identifies informative features within its own signal." aria-pressed="false">Self-attention</button><span class="flowarrow" aria-hidden="true">→</span>
-<button data-note="The model relates patterns in the brain signal to patterns in the muscle signal." aria-pressed="false">Cross-attention</button><span class="flowarrow" aria-hidden="true">→</span>
+<button data-note="EEG features form the queries. Muscle features supply the keys and values, letting the model attend to related patterns in the forearm." aria-pressed="false">Cross-attention</button><span class="flowarrow" aria-hidden="true">→</span>
 <button data-note="The classifier uses the combined features to predict one of four hand or wrist gestures." aria-pressed="false">Four gestures</button></div>
-<p aria-live="polite">A convolutional network extracts features from the filtered brain recordings.</p></div>
-<div class="split">
-<div>
-<h3>Findings and limits</h3>
-<p>The model achieved 92.45% accuracy on clean data. Accuracy fell to 78.05% with an 80% reduction in sEMG amplitude and 75.46% under the strongest spectral tilt.</p>
-<p class="note">We simulated fatigue-related changes in recordings from eight healthy participants. Performance under natural fatigue and in clinical settings remains untested.</p><a href="publications.html#paper-icbme" class="action">ICBME 2026 paper details<svg class="icon arrow" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></div>
-<figure class="chart"><figcaption>Gesture accuracy · EEG + sEMG</figcaption>
-<div class="row"><span>Clean signals</span><strong>92.45%</strong></div>
-<div class="track" aria-hidden="true"><i style="width:92.45%"></i></div>
-<div class="row"><span>Amplitude reduced by 80%</span><strong>78.05%</strong></div>
-<div class="track" aria-hidden="true"><i style="width:78.05%"></i></div>
-<div class="row"><span>Strongest spectral tilt</span><strong>75.46%</strong></div>
-<div class="track" aria-hidden="true"><i style="width:75.46%"></i></div>
-</figure></div>
+<p aria-live="polite">A one-dimensional convolutional network extracts features from three selected EEG channels (F7, FC6 and C3).</p></div>
+<h3>What changed as the signal weakened?</h3>
+<p>The two models were 6.37 percentage points apart on clean recordings. When I reduced muscle signal amplitude by 80%, that gap grew to 41.25 points. Both the sensor inputs and model architecture differ in this comparison.</p>
+<figure class="explore" id="results-1">
+<div class="exphead"><figcaption><span class="tag">ICBME 2026 · Brain and muscle signals</span>Compare model accuracy</figcaption>
+<div class="switch" role="group" aria-label="Simulated change">
+<button type="button" aria-pressed="true">Amplitude</button>
+<button type="button" aria-pressed="false">Spectral tilt</button></div></div>
+<section class="testview" aria-label="Amplitude reduction">
+<div class="measurements" aria-live="polite" aria-atomic="true">
+<div class="measureTitle">80% amplitude reduction</div>
+<div class="reading c0"><span>Cross-attention · EEG + sEMG</span><strong>78.05%</strong></div>
+<div class="reading c1"><span>CNN · sEMG only</span><strong>36.80%</strong></div>
+<div class="difference">Difference of 41.25 percentage points</div></div>
+<div class="plot">
+<div class="plot-title">Gesture accuracy</div>
+<div class="canvas" aria-hidden="true">
+<div class="ruler" style="top:100%"><span>0%</span></div>
+<div class="ruler" style="top:75%"><span>25%</span></div>
+<div class="ruler" style="top:50%"><span>50%</span></div>
+<div class="ruler" style="top:25%"><span>75%</span></div>
+<div class="ruler" style="top:0%"><span>100%</span></div>
+<div class="guide"></div><svg viewBox="0 0 400 100" width="100%" height="100%" preserveAspectRatio="none"><polyline class="curve c0" points="0,7.55 100,10.22 200,11.54 300,13.90 400,21.95" vector-effect="non-scaling-stroke"/><polyline class="curve c1" points="0,13.92 100,15.02 200,16.20 300,28.40 400,63.20" vector-effect="non-scaling-stroke"/></svg>
+<div class="marker c0" style="left:0%;top:7.55%"></div>
+<div class="marker c0" style="left:25%;top:10.22%"></div>
+<div class="marker c0" style="left:50%;top:11.54%"></div>
+<div class="marker c0" style="left:75%;top:13.90%"></div>
+<div class="marker c0" style="left:100%;top:21.95%"></div>
+<div class="marker c1" style="left:0%;top:13.92%"></div>
+<div class="marker c1" style="left:25%;top:15.02%"></div>
+<div class="marker c1" style="left:50%;top:16.20%"></div>
+<div class="marker c1" style="left:75%;top:28.40%"></div>
+<div class="marker c1" style="left:100%;top:63.20%"></div></div>
+<div class="ticks" role="group" aria-label="Choose a test condition">
+<button type="button" data-point="0" aria-label="Clean, amplitude reduction" aria-pressed="false">Clean</button>
+<button type="button" data-point="1" aria-label="10%, amplitude reduction" aria-pressed="false">10%</button>
+<button type="button" data-point="2" aria-label="20%, amplitude reduction" aria-pressed="false">20%</button>
+<button type="button" data-point="3" aria-label="50%, amplitude reduction" aria-pressed="false">50%</button>
+<button type="button" data-point="4" aria-label="80%, amplitude reduction" aria-pressed="true">80%</button></div>
+<div class="axis">Amplitude reduction</div></div>
+<details class="values"><summary>All values · ICBME 2026, Table II</summary><table><thead><tr><th scope="col">Test</th><th scope="col">Cross-attention · EEG + sEMG</th><th scope="col">CNN · sEMG only</th></tr></thead><tbody><tr><th scope="row">Clean</th><td>92.45%</td><td>86.08%</td></tr><tr><th scope="row">10%</th><td>89.78%</td><td>84.98%</td></tr><tr><th scope="row">20%</th><td>88.46%</td><td>83.80%</td></tr><tr><th scope="row">50%</th><td>86.10%</td><td>71.60%</td></tr><tr><th scope="row">80%</th><td>78.05%</td><td>36.80%</td></tr></tbody></table>
+</details>
+</section>
+<section class="testview" aria-label="Spectral cutoff">
+<div class="measurements" aria-live="polite" aria-atomic="true">
+<div class="measureTitle">Spectral tilt · 70 Hz cutoff</div>
+<div class="reading c0"><span>Cross-attention · EEG + sEMG</span><strong>75.46%</strong></div>
+<div class="reading c1"><span>CNN · sEMG only</span><strong>43.18%</strong></div>
+<div class="difference">Difference of 32.28 percentage points</div></div>
+<div class="plot">
+<div class="plot-title">Gesture accuracy</div>
+<div class="canvas" aria-hidden="true">
+<div class="ruler" style="top:100%"><span>0%</span></div>
+<div class="ruler" style="top:75%"><span>25%</span></div>
+<div class="ruler" style="top:50%"><span>50%</span></div>
+<div class="ruler" style="top:25%"><span>75%</span></div>
+<div class="ruler" style="top:0%"><span>100%</span></div>
+<div class="guide"></div><svg viewBox="0 0 400 100" width="100%" height="100%" preserveAspectRatio="none"><polyline class="curve c0" points="0,7.55 100,11.08 200,14.79 300,19.28 400,24.54" vector-effect="non-scaling-stroke"/><polyline class="curve c1" points="0,13.92 100,18.26 200,24.35 300,36.44 400,56.82" vector-effect="non-scaling-stroke"/></svg>
+<div class="marker c0" style="left:0%;top:7.55%"></div>
+<div class="marker c0" style="left:25%;top:11.08%"></div>
+<div class="marker c0" style="left:50%;top:14.79%"></div>
+<div class="marker c0" style="left:75%;top:19.28%"></div>
+<div class="marker c0" style="left:100%;top:24.54%"></div>
+<div class="marker c1" style="left:0%;top:13.92%"></div>
+<div class="marker c1" style="left:25%;top:18.26%"></div>
+<div class="marker c1" style="left:50%;top:24.35%"></div>
+<div class="marker c1" style="left:75%;top:36.44%"></div>
+<div class="marker c1" style="left:100%;top:56.82%"></div></div>
+<div class="ticks" role="group" aria-label="Choose a test condition">
+<button type="button" data-point="0" aria-label="Clean, spectral cutoff" aria-pressed="false">Clean</button>
+<button type="button" data-point="1" aria-label="220 Hz, spectral cutoff" aria-pressed="false">220 Hz</button>
+<button type="button" data-point="2" aria-label="170 Hz, spectral cutoff" aria-pressed="false">170 Hz</button>
+<button type="button" data-point="3" aria-label="120 Hz, spectral cutoff" aria-pressed="false">120 Hz</button>
+<button type="button" data-point="4" aria-label="70 Hz, spectral cutoff" aria-pressed="true">70 Hz</button></div>
+<div class="axis">Spectral cutoff</div></div>
+<details class="values"><summary>All values · ICBME 2026, Table III</summary><table><thead><tr><th scope="col">Test</th><th scope="col">Cross-attention · EEG + sEMG</th><th scope="col">CNN · sEMG only</th></tr></thead><tbody><tr><th scope="row">Clean</th><td>92.45%</td><td>86.08%</td></tr><tr><th scope="row">220 Hz</th><td>88.92%</td><td>81.74%</td></tr><tr><th scope="row">170 Hz</th><td>85.21%</td><td>75.65%</td></tr><tr><th scope="row">120 Hz</th><td>80.72%</td><td>63.56%</td></tr><tr><th scope="row">70 Hz</th><td>75.46%</td><td>43.18%</td></tr></tbody></table>
+</details>
+</section><small>Select a label below the chart to compare accuracy. I trained both models on clean recordings. Lower cutoffs suppress more high-frequency activity.</small>
+</figure>
+<details><summary>How I separated training and testing</summary>
+<p>I trained on the first three trials from each participant and reserved the fourth for testing. I split trials before generating windows so that segments from the same trial stayed together. The cross-attention model achieved 92.45% on the clean holdout in the robustness tests. A separate within-subject cross-validation analysis averaged 95.68%.</p>
+</details>
+<p class="note">We tested held-out trials from the same eight healthy adults. The simulations do not establish performance for new users, natural fatigue or clinical use.</p><a href="publications.html#paper-icbme" class="action">ICBME 2026 paper details<svg class="icon arrow" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
 </article>
 <article class="study" id="research-2">
-<div class="tag">Research study · 2026</div>
-<h2>Gesture recognition under simulated fatigue</h2>
+<div class="tag">Surface EMG · ICEE 2026</div>
+<h2>Recognizing gestures with forearm sensors alone</h2>
 <div class="split">
 <div>
-<h3>How well do small gesture classifiers handle simulated muscle fatigue?</h3>
-<p>I compared convolutional neural networks (CNNs) and gated recurrent units (GRUs) using forearm signals from the same recording sessions as the fusion study.</p>
-<details><summary>How I tested robustness</summary>
-<p>I used 250 ms windows from six channels and compared classical classifiers with neural networks. I reduced signal amplitude or shifted the frequency distribution to simulate two effects of fatigue.</p>
+<h3>Would the best model on clean signals also handle fatigue?</h3>
+<p>I returned to the same recordings and used just the six muscle channels. I compared convolutional neural networks (CNNs) with gated recurrent units (GRUs), which track how the signal changes over time.</p>
+<details><summary>Signal windows and baseline models</summary>
+<p>I divided the forearm signals into 250 ms windows with 50% overlap. For each participant I held out the fourth trial for testing. I also compared six classical approaches, including support vector machines and a random forest, against the neural networks.</p>
 </details></div>
 <figure class="branch"><figcaption>Models compared</figcaption>
 <div><span>6-channel<br>sEMG</span><svg viewBox="0 0 120 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40H42Q55 40 55 28V23Q55 14 68 14H118M42 40Q55 40 55 52V57Q55 66 68 66H118" fill="none" stroke="currentColor" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>
@@ -102,32 +173,104 @@
 <button data-note="The convolutional models identify local patterns in short windows." aria-pressed="false">CNN</button>
 <button data-note="The recurrent models capture how muscle activity changes over time." aria-pressed="false">GRU</button></div><span class="flowarrow" aria-hidden="true">→</span>
 <button data-note="I evaluated each architecture with and without multi-head self-attention." aria-pressed="false">With or without attention</button><span class="flowarrow" aria-hidden="true">→</span>
-<button data-note="I tested models trained on clean signals against simulated amplitude attenuation and spectral tilt." aria-pressed="false">Fatigue tests</button></div>
+<button data-note="I tested models trained on clean signals against simulated amplitude attenuation with noise and spectral tilt." aria-pressed="false">Fatigue tests</button></div>
 <p aria-live="polite">I split six-channel muscle recordings into 250 ms windows.</p></div>
-<div class="split">
-<div>
-<h3>Findings and limits</h3>
-<p>The CNN with attention achieved 98.23% accuracy on clean signals. The GRU with attention retained 65.19% accuracy at the strongest amplitude reduction and 84.58% at the strongest spectral tilt.</p>
-<p class="note">We simulated fatigue-related changes in recordings from eight healthy participants. Performance under natural fatigue and in clinical settings remains untested.</p><a href="publications.html#paper-icee" class="action">ICEE 2026 paper details<svg class="icon arrow" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></div>
-<figure class="chart"><figcaption>Accuracy · GRU with attention</figcaption>
-<div class="row"><span>Amplitude reduced by 80%</span><strong>65.19%</strong></div>
-<div class="track" aria-hidden="true"><i style="width:65.19%"></i></div>
-<div class="row"><span>Strongest spectral tilt</span><strong>84.58%</strong></div>
-<div class="track" aria-hidden="true"><i style="width:84.58%"></i></div>
-</figure></div>
+<h3>Clean accuracy told only part of the story</h3>
+<p>The CNN with attention led on clean signals at 98.23%. At the strongest spectral tilt, its accuracy fell to 57.16%. The GRU with attention reached 84.58% under that condition. The chart compares it with the plain CNN baseline.</p>
+<figure class="explore" id="results-2">
+<div class="exphead"><figcaption><span class="tag">ICEE 2026 · Muscle signals</span>Compare model accuracy</figcaption>
+<div class="switch" role="group" aria-label="Simulated change">
+<button type="button" aria-pressed="false">Amplitude</button>
+<button type="button" aria-pressed="true">Spectral tilt</button></div></div>
+<section class="testview" aria-label="Amplitude reduction with noise">
+<div class="measurements" aria-live="polite" aria-atomic="true">
+<div class="measureTitle">80% amplitude reduction + noise</div>
+<div class="reading c0"><span>GRU with attention</span><strong>65.19%</strong></div>
+<div class="reading c1"><span>CNN</span><strong>29.21%</strong></div>
+<div class="difference">Difference of 35.98 percentage points</div></div>
+<div class="plot">
+<div class="plot-title">Gesture accuracy</div>
+<div class="canvas" aria-hidden="true">
+<div class="ruler" style="top:100%"><span>0%</span></div>
+<div class="ruler" style="top:75%"><span>25%</span></div>
+<div class="ruler" style="top:50%"><span>50%</span></div>
+<div class="ruler" style="top:25%"><span>75%</span></div>
+<div class="ruler" style="top:0%"><span>100%</span></div>
+<div class="guide"></div><svg viewBox="0 0 400 100" width="100%" height="100%" preserveAspectRatio="none"><polyline class="curve c0" points="0,2.43 100,3.17 200,3.93 300,11.89 400,34.81" vector-effect="non-scaling-stroke"/><polyline class="curve c1" points="0,5.93 100,9.94 200,24.70 300,56.10 400,70.79" vector-effect="non-scaling-stroke"/></svg>
+<div class="marker c0" style="left:0%;top:2.43%"></div>
+<div class="marker c0" style="left:25%;top:3.17%"></div>
+<div class="marker c0" style="left:50%;top:3.93%"></div>
+<div class="marker c0" style="left:75%;top:11.89%"></div>
+<div class="marker c0" style="left:100%;top:34.81%"></div>
+<div class="marker c1" style="left:0%;top:5.93%"></div>
+<div class="marker c1" style="left:25%;top:9.94%"></div>
+<div class="marker c1" style="left:50%;top:24.70%"></div>
+<div class="marker c1" style="left:75%;top:56.10%"></div>
+<div class="marker c1" style="left:100%;top:70.79%"></div></div>
+<div class="ticks" role="group" aria-label="Choose a test condition">
+<button type="button" data-point="0" aria-label="Clean, amplitude reduction with noise" aria-pressed="false">Clean</button>
+<button type="button" data-point="1" aria-label="10%, amplitude reduction with noise" aria-pressed="false">10%</button>
+<button type="button" data-point="2" aria-label="20%, amplitude reduction with noise" aria-pressed="false">20%</button>
+<button type="button" data-point="3" aria-label="50%, amplitude reduction with noise" aria-pressed="false">50%</button>
+<button type="button" data-point="4" aria-label="80%, amplitude reduction with noise" aria-pressed="true">80%</button></div>
+<div class="axis">Amplitude reduction with noise</div></div>
+<details class="values"><summary>All values · ICEE 2026, Table II</summary><table><thead><tr><th scope="col">Test</th><th scope="col">GRU with attention</th><th scope="col">CNN</th></tr></thead><tbody><tr><th scope="row">Clean</th><td>97.57%</td><td>94.07%</td></tr><tr><th scope="row">10%</th><td>96.83%</td><td>90.06%</td></tr><tr><th scope="row">20%</th><td>96.07%</td><td>75.30%</td></tr><tr><th scope="row">50%</th><td>88.11%</td><td>43.90%</td></tr><tr><th scope="row">80%</th><td>65.19%</td><td>29.21%</td></tr></tbody></table>
+</details>
+</section>
+<section class="testview" aria-label="Spectral cutoff">
+<div class="measurements" aria-live="polite" aria-atomic="true">
+<div class="measureTitle">Spectral tilt · 70 Hz cutoff</div>
+<div class="reading c0"><span>GRU with attention</span><strong>84.58%</strong></div>
+<div class="reading c1"><span>CNN</span><strong>53.81%</strong></div>
+<div class="difference">Difference of 30.77 percentage points</div></div>
+<div class="plot">
+<div class="plot-title">Gesture accuracy</div>
+<div class="canvas" aria-hidden="true">
+<div class="ruler" style="top:100%"><span>0%</span></div>
+<div class="ruler" style="top:75%"><span>25%</span></div>
+<div class="ruler" style="top:50%"><span>50%</span></div>
+<div class="ruler" style="top:25%"><span>75%</span></div>
+<div class="ruler" style="top:0%"><span>100%</span></div>
+<div class="guide"></div><svg viewBox="0 0 400 100" width="100%" height="100%" preserveAspectRatio="none"><polyline class="curve c0" points="0,2.43 100,6.41 200,8.30 300,10.95 400,15.42" vector-effect="non-scaling-stroke"/><polyline class="curve c1" points="0,5.93 100,32.99 200,38.42 300,42.27 400,46.19" vector-effect="non-scaling-stroke"/></svg>
+<div class="marker c0" style="left:0%;top:2.43%"></div>
+<div class="marker c0" style="left:25%;top:6.41%"></div>
+<div class="marker c0" style="left:50%;top:8.30%"></div>
+<div class="marker c0" style="left:75%;top:10.95%"></div>
+<div class="marker c0" style="left:100%;top:15.42%"></div>
+<div class="marker c1" style="left:0%;top:5.93%"></div>
+<div class="marker c1" style="left:25%;top:32.99%"></div>
+<div class="marker c1" style="left:50%;top:38.42%"></div>
+<div class="marker c1" style="left:75%;top:42.27%"></div>
+<div class="marker c1" style="left:100%;top:46.19%"></div></div>
+<div class="ticks" role="group" aria-label="Choose a test condition">
+<button type="button" data-point="0" aria-label="Clean, spectral cutoff" aria-pressed="false">Clean</button>
+<button type="button" data-point="1" aria-label="220 Hz, spectral cutoff" aria-pressed="false">220 Hz</button>
+<button type="button" data-point="2" aria-label="170 Hz, spectral cutoff" aria-pressed="false">170 Hz</button>
+<button type="button" data-point="3" aria-label="120 Hz, spectral cutoff" aria-pressed="false">120 Hz</button>
+<button type="button" data-point="4" aria-label="70 Hz, spectral cutoff" aria-pressed="true">70 Hz</button></div>
+<div class="axis">Spectral cutoff</div></div>
+<details class="values"><summary>All values · ICEE 2026, Table IV</summary><table><thead><tr><th scope="col">Test</th><th scope="col">GRU with attention</th><th scope="col">CNN</th></tr></thead><tbody><tr><th scope="row">Clean</th><td>97.57%</td><td>94.07%</td></tr><tr><th scope="row">220 Hz</th><td>93.59%</td><td>67.01%</td></tr><tr><th scope="row">170 Hz</th><td>91.70%</td><td>61.58%</td></tr><tr><th scope="row">120 Hz</th><td>89.05%</td><td>57.73%</td></tr><tr><th scope="row">70 Hz</th><td>84.58%</td><td>53.81%</td></tr></tbody></table>
+</details>
+</section><small>Select a label below the chart to compare accuracy. I trained both models on clean recordings. Lower cutoffs suppress more high-frequency activity.</small>
+</figure>
+<details><summary>How much did performance vary across people?</summary>
+<p>At the 70 Hz cutoff, individual accuracy for the GRU with attention ranged from 70.31% to 96.25%. At the strongest amplitude reduction with added noise, it ranged from 50.04% to 81.70%. These differences make me interested in how much calibration a wearable decoder needs for each person.</p><small>ICEE 2026, Tables III and V</small>
+</details>
+<p class="note">We tested held-out trials from the same eight healthy adults. The simulations do not establish performance for new users, natural fatigue or clinical use.</p><a href="publications.html#paper-icee" class="action">ICEE 2026 paper details<svg class="icon arrow" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
 </article>
 <article class="study" id="research-3">
-<div class="tag">Undergraduate research · Summer 2023</div>
+<div class="tag">Undergraduate research · University of Tehran · Summer 2023</div>
 <h2>Microsaccades in the visual nervous system</h2>
-<h3>How do tiny eye movements relate to the images an animal sees?</h3>
-<p>I analyzed rodent gaze recordings to detect small, involuntary eye movements called microsaccades. I examined their relationship to statistical features of the visual stimulus.</p><a href="about.html#education" class="action">University of Tehran project<svg class="icon arrow" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+<h3>When do the eyes move during fixation?</h3>
+<p>Even during fixation, the eyes make tiny involuntary movements called microsaccades. I detected these movements in rodent gaze recordings and examined how their timing related to the statistical properties of the images the animals saw.</p>
+<p>Both projects share a question that still interests me. How can we pick out a brief movement from a noisy recording? In my master’s work, I also had to align two signals sampled at different rates.</p><a href="about.html#education" class="action">About my undergraduate work<svg class="icon arrow" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
 </article>
 </main>
 <footer>
 <div class="wrap">
 <div class="footerrow">
-<div><strong>Aliasghar Bagheri Tirtashi</strong><br><a href="mailto:aliasghar.bagheri79@sharif.edu" class="">aliasghar.bagheri79@sharif.edu</a></div>
+<div><strong>Aliasghar Bagheri Tirtashi</strong><br><a href="mailto:bagheriali842@gmail.com" class="">bagheriali842@gmail.com</a></div>
 <div class="actions"><a href="https://scholar.google.com/citations?user=hEYMCQ0AAAAJ&amp;hl=en" class="social" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" fill="none" focusable="false" height="19" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="19" xmlns="http://www.w3.org/2000/svg"><path d="m2 9 10-6 10 6-10 6-10-6Z"></path><path d="M6 11.5V17c3.5 3 8.5 3 12 0v-5.5M22 9v7"></path></svg>Google Scholar</a><a href="https://github.com/aliasgharbagheri2079" class="social" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" fill="none" focusable="false" height="19" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="19" xmlns="http://www.w3.org/2000/svg"><path d="M9 19c-4 1.5-4-2-6-2m12 4v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 19 3.77 5.07 5.07 0 0 0 18.91 0S17.73-.35 15 1.48a13.38 13.38 0 0 0-7 0C5.27-.35 4.09 0 4.09 0A5.07 5.07 0 0 0 4 3.77 5.44 5.44 0 0 0 2.5 7.54c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 8 17.13V21"></path></svg>GitHub</a><a href="https://www.linkedin.com/in/aliasghar-bagheri/" class="social" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" fill="none" focusable="false" height="19" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="19" xmlns="http://www.w3.org/2000/svg"><rect height="20" rx="2" width="20" x="2" y="2"></rect><path d="M7 10v7M7 7h.01M11 17v-7h4a3 3 0 0 1 3 3v4M11 13a3 3 0 0 1 3-3"></path></svg>LinkedIn</a></div></div>
-<div class="base"><span>© 2026 Aliasghar Bagheri Tirtashi</span><a href="CV.pdf" class="">CV (PDF)</a><a href="contact.html" class="">Contact</a><a href="#top" class="">Back to top<svg class="icon up" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-6 6 6-6 6 6"/></svg></a></div></div>
+<div class="base"><span>© 2026 Aliasghar Bagheri Tirtashi</span><a href="CV.pdf?v=4" class="">CV (PDF)</a><a href="contact.html" class="">Contact</a><a href="#top" class="">Back to top<svg class="icon up" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-6 6 6-6 6 6"/></svg></a></div></div>
 </footer>
 </body></html>

@@ -2,7 +2,12 @@ window.portfolioIndex = [
   [
     "index.html",
     "Home",
-    "Neural engineering and AI for rehabilitation. Explore EEG and sEMG research, publications and academic experience."
+    "Aliasghar Bagheri Tirtashi, PhD applicant in neural engineering. I study brain and muscle signals for hand gesture recognition and rehabilitation."
+  ],
+  [
+    "index.html#interests",
+    "Research interests and PhD goals",
+    "wearable rehabilitation brain computer interfaces neural engineering AI healthcare physiological time series"
   ],
   [
     "projects.html",
@@ -12,7 +17,7 @@ window.portfolioIndex = [
   [
     "projects.html#research-1",
     "EEG–sEMG fusion",
-    "master thesis AI EEG EMG gesture cross-attention neural decoding CNN biosignal brain rehabilitation wavelet ICA"
+    "master thesis AI EEG EMG gesture cross-attention neural decoding CNN biosignal brain rehabilitation wavelet coherence ICA F7 FC6 C3 g.tec Noraxon"
   ],
   [
     "projects.html#research-2",
@@ -25,14 +30,24 @@ window.portfolioIndex = [
     "visual neuroscience eye movements rodents gaze undergraduate"
   ],
   [
+    "projects.html#results-1",
+    "Fusion results · ICBME",
+    "compare models gesture accuracy amplitude spectral tilt data graphs results 92.45 89.78 88.46 86.1 78.05 86.08 84.98 83.8 71.6 36.8 92.45 88.92 85.21 80.72 75.46 86.08 81.74 75.65 63.56 43.18"
+  ],
+  [
+    "projects.html#results-2",
+    "sEMG results · ICEE",
+    "compare models gesture accuracy amplitude spectral tilt data graphs results 97.57 96.83 96.07 88.11 65.19 94.07 90.06 75.3 43.9 29.21 97.57 93.59 91.7 89.05 84.58 94.07 67.01 61.58 57.73 53.81"
+  ],
+  [
     "publications.html#paper-icee",
     "Fatigue-Resistant s-EMG Hand Gesture Recognition with Lightweight Recurrent–Attention Networks",
-    "publication 2026 icee 10.1109/ICEE70628.2026.11710601"
+    "publication author Aliasghar Bagheri Tirtashi Mehran Jahed citation BibTeX 2026 icee 10.1109/ICEE70628.2026.11710601"
   ],
   [
     "publications.html#paper-icbme",
     "Robust EEG–sEMG Fusion for Hand Gesture Recognition Using Cross-Attention",
-    "publication 2026 icbme "
+    "publication author Aliasghar Bagheri Tirtashi Mehran Jahed citation BibTeX 2026 icbme "
   ],
   [
     "publications.html",
@@ -42,7 +57,12 @@ window.portfolioIndex = [
   [
     "about.html#education",
     "Education",
-    "  SEP 2024 – SEP 2026  M.Sc. Electrical Engineering (Bioelectric)   Sharif University of Technology   GPA:  17.53/20 (3.84/4)  Supervisor:  Prof. Mehran Jahed    Thesis:  Neuromuscular Behavior Analysis Based on the Fusion of Electroencephalography and Electromyography Signals for Hand Movement Recognition in Rehabilitation Applications.  View thesis research       SEP 2018 – SEP 2023  B.Sc. Electrical Engineering (Bioelectric)   University of Tehran   GPA:  16.01/20 (3.42/4)  Supervisor:  Prof. Mohammadreza Abolghasemi Dehaghani    Project:  Microsaccade Representation in the Visual Nervous System.  View project     "
+    "  SEP 2024 – SEP 2026  M.Sc. Electrical Engineering (Bioelectric)   Sharif University of Technology   GPA:  17.53/20  Supervisor:  Prof. Mehran Jahed    Thesis:  Neuromuscular Behavior Analysis Based on the Fusion of Electroencephalography and Electromyography Signals for Hand Movement Recognition in Rehabilitation Applications.  View thesis research       SEP 2018 – SEP 2023  B.Sc. Electrical Engineering (Bioelectric)   University of Tehran   GPA:  16.01/20  Supervisor:  Prof. Mohammadreza Abolghasemi Dehaghani    Project:  Microsaccade Representation in the Visual Nervous System.  View project     "
+  ],
+  [
+    "about.html#honors",
+    "Academic honors",
+    "  2024 · Electrical engineering  23rd among approximately 8,600 candidates  National master’s entrance examination in electrical engineering, Iran  \n  2018 · University admission  72nd among approximately 150,000 candidates  Iranian National University Entrance Examination  "
   ],
   [
     "about.html#teaching",
@@ -52,7 +72,7 @@ window.portfolioIndex = [
   [
     "about.html#skills",
     "Technical skills",
-    "  Biomedical Signal Processing  EEG/sEMG acquisition, filtering, independent component analysis, synchronization, wavelet coherence, channel selection, and time–frequency analysis.    AI for Biosignals  CNNs, GRUs, self-attention, cross-attention, multimodal fusion, and physiological time-series modeling.    Research Computing  Python, MATLAB, TensorFlow/Keras, PyTorch, scikit-learn, NumPy, pandas, Matplotlib, Google Colab, Jupyter, and LaTeX.    AI Development  RAG, MCP, LangChain, Claude Code, and integration with AI APIs from OpenAI, Anthropic, and Google.  "
+    "  Biomedical Signal Processing  EEG and sEMG acquisition with g.tec and Noraxon, filtering, independent component analysis, synchronization, wavelet coherence, channel selection, and time–frequency analysis.    AI for Biosignals  CNNs, GRUs, self-attention, cross-attention, multimodal fusion, and physiological time-series modeling and evaluation.    Research Computing  Python, MATLAB, TensorFlow/Keras, PyTorch, scikit-learn, NumPy, pandas, Matplotlib, Google Colab, Jupyter, and LaTeX.    AI Development  RAG, MCP, LangChain, Claude Code, and integration with AI APIs from OpenAI, Anthropic, and Google.  "
   ],
   [
     "about.html#work",

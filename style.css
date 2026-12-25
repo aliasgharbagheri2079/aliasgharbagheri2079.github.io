@@ -407,3 +407,158 @@ input:focus,textarea:focus,select:focus{border-color:var(--accent);box-shadow:0 
  figure,.architecture{padding:16px}
  .gallery-tabs button{font-size:13px}
 }
+
+/* Research overview */
+.hero .lead strong{font-weight:620;color:var(--accent)}
+.hero .actions .button{border-radius:var(--corner)}
+.context{max-width:82ch;margin-top:10px}
+.studies{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin:26px 0 44px}
+.highlight{display:flex;flex-direction:column;padding:clamp(22px,2.45vw,32px);border:1px solid var(--edge,var(--line));border-radius:18px;background:linear-gradient(160deg,var(--wash),var(--paper) 62%);box-shadow:0 8px 24px -18px var(--shadow)}
+.highlight:nth-child(2){background:linear-gradient(160deg,color-mix(in srgb,var(--glow) 42%,var(--paper)),var(--paper) 62%)}
+.highlight h3{margin-top:10px;max-width:32ch;text-wrap:balance}
+.highlight h3 a{color:var(--ink);text-decoration:none}
+.highlight h3 a:hover{color:var(--accent);text-decoration:underline}
+.highlight p{font-size:16px;margin:14px 0 24px}
+.highlight .actions{gap:2px 20px;justify-content:space-between}
+.highlight .mini{margin-top:auto;background:none;padding:18px 0 4px;border:none;border-top:1px solid var(--line);border-radius:0;box-shadow:none}
+.mini .track:last-child i{background:var(--secondary,var(--soft))}
+.mini .row{justify-content:space-between}
+.mini figcaption{margin-bottom:12px}
+.closing{padding:36px 0 8px}
+.pagehead p{max-width:72ch}
+.pagehead nav a{text-decoration:none;gap:5px}
+.pagehead nav a:before{content:'↓';font-size:17px}
+.pagehead nav a:hover{text-decoration:underline}
+.study h2{max-width:40ch}
+.study>p{max-width:79ch}
+.study .split,.paper .split{align-items:center}
+.study .note{max-width:78ch;margin-top:24px}
+.study>details,.paper details{max-width:none}
+.paper h2{max-width:46ch;margin-bottom:12px}
+.paper .byline{max-width:none}
+.paper .split{margin:26px 0 30px}
+.paper .actions{gap:8px 20px}
+.paper pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.65 ui-monospace,monospace;background:var(--wash);border-radius:var(--corner);padding:16px;margin:0}
+.paper details[open]{padding-bottom:14px}
+.paper details:last-child{border-bottom:1px solid var(--line)}
+#honors h3{color:var(--accent)}
+#skills>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 26px}
+#skills article{padding:12px 0 0;margin:0;border-top:2px solid var(--edge,var(--line))}
+:root #skills article h3{font-size:20px}
+#skills p{font-size:16px}
+.emailrow{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:16px}
+.emailrow a{padding:8px 0}
+.copy-mail{font-size:13px;border-radius:var(--corner);background:var(--wash);padding:0 11px;color:var(--accent)}
+#contact-form{background:var(--wash);padding:clamp(18px,2.5vw,36px);border:1px solid var(--edge,var(--line));border-radius:var(--panel)}
+.contact{align-items:start}
+.contact .profiles{border-top:1px solid var(--line);padding-top:16px}
+.form-status:empty{display:none}
+.explore{background:linear-gradient(135deg,var(--wash),var(--paper) 84%);margin:28px 0;padding:clamp(18px,2.6vw,34px)}
+.exphead{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.exphead figcaption{margin:0;letter-spacing:-.03em;font-size:21px}
+.switch{display:none;gap:3px;padding:3px;border:1px solid var(--edge,var(--line));background:var(--paper);border-radius:12px}
+.interactive .switch{display:flex}
+.switch button,.ticks button{font-size:14px;min-height:44px;border-radius:8px;color:var(--muted);font-weight:580}
+.switch button{padding:0 15px}
+.explore button[aria-pressed=true]{background:var(--accent);color:var(--paper);text-decoration:none}
+.explore button:hover:not([aria-pressed=true]){color:var(--accent);background:var(--wash)}
+.testview{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,35%);gap:22px 6%;align-items:center;margin:24px 0 0;--pos:100%}
+.plot{grid-area:1/1}
+.plot-title,.axis{color:var(--muted);font-size:14px;font-weight:550}
+.axis{text-align:center;margin:3px 0 0 14px}
+.canvas{height:190px;position:relative;margin:20px 32px 0 48px}
+.canvas svg{position:absolute;inset:0;overflow:visible}
+.ruler{position:absolute;left:0;right:0;border-top:1px solid var(--line)}
+.ruler span{position:absolute;right:calc(100% + 8px);transform:translateY(-55%);font-size:12px;color:var(--soft);font-variant-numeric:tabular-nums}
+.c0{color:var(--accent)}
+.c1{color:var(--secondary,var(--soft))}
+.curve{stroke:currentColor;fill:none;stroke-width:3;stroke-linejoin:round}
+.curve.c1{stroke-dasharray:6 4;stroke-width:2.5}
+.guide{position:absolute;left:var(--pos);top:0;bottom:-9px;border-left:1px dashed var(--field,var(--soft))}
+.marker{position:absolute;transform:translate(-50%,-50%);background:var(--paper);border:2px solid currentColor;width:10px;height:10px;border-radius:50%}
+.marker.c1{border-radius:2px}
+.marker.chosen{box-shadow:0 0 0 4px color-mix(in srgb,currentColor 15%,transparent);background:currentColor}
+.ticks{display:flex;margin:13px 0 0 16px;justify-content:space-between}
+.ticks button{width:64px;font-size:13px;font-variant-numeric:tabular-nums}
+.measurements{grid-area:1/2;font-size:15px}
+.measureTitle{font-weight:630;letter-spacing:-.022em;font-size:17px;border-bottom:1px solid var(--line);padding-bottom:12px}
+.reading{margin-top:15px;line-height:1.4}
+.reading span{display:flex;align-items:center;gap:8px;font-weight:550}
+.reading span:before{content:"";width:10px;height:10px;border-radius:50%;background:currentColor;flex:none}
+.reading.c1 span:before{border-radius:2px}
+.reading strong{display:block;font-size:clamp(24px,2.4vw,34px);letter-spacing:-.04em;font-variant-numeric:tabular-nums;color:inherit}
+.difference{font-size:14px;color:var(--muted);margin-top:14px;padding-top:10px;border-top:1px solid var(--line)}
+.values{grid-column:1/-1;max-width:none;margin:0}
+.values table{width:100%;border-collapse:collapse;font-size:15px;text-align:right;font-variant-numeric:tabular-nums}
+.values th{font-weight:600}
+.values tr>*{border-top:1px solid var(--line);padding:9px 5px}
+.values tr>*:first-child{text-align:left}
+.explore small{margin-top:0}
+.values[open]{padding-bottom:18px}
+@media(max-width:950px){
+ .studies{gap:16px}
+ .highlight .actions{gap:4px 10px}
+ .testview{column-gap:4%}
+ .contact{grid-template-columns:42% 1fr}
+ .switch button{padding-inline:11px}
+}
+@media(max-width:760px){
+ .studies,.contact,#skills>div{grid-template-columns:100%}
+ .highlight{padding:20px}
+ .studies{margin:18px 0 28px}
+ .highlight p{margin-bottom:18px}
+ .closing{padding:26px 0 5px}
+ .context,.study>p,.study .split p{font-size:16px}
+ .testview{grid-template-columns:100%;gap:16px;margin-top:16px}
+ .plot,.measurements{grid-area:auto}
+ .measurements{grid-row:2}
+ .measureTitle{font-size:15px;padding-bottom:6px}
+ .reading{display:flex;align-items:center;justify-content:space-between;font-size:14px;gap:10px;margin-top:8px}
+ .reading strong{font-size:20px}
+ .difference{padding-top:7px;margin-top:8px}
+ .canvas{height:150px;margin:18px 25px 0 37px}
+ .ruler span{font-size:11px;right:calc(100% + 5px)}
+ .ticks{margin-left:12px}
+ .ticks button{width:50px;font-size:12px;letter-spacing:-.04em}
+ .axis,.plot-title{font-size:13px}
+ .exphead{gap:12px}
+ .switch{width:100%}
+ .switch button{flex:1}
+ .values table{font-size:13px;line-height:1.35}
+ .values tr>*{padding:9px 3px}
+ .values th:first-child{min-width:55px}
+ .explore{padding:15px}
+ .highlight .actions a,.values summary{font-size:14px}
+ .contact{gap:30px}
+ .emailrow{gap:6px;font-size:15px}
+ .contact h2{margin-bottom:16px}
+}
+@media(max-width:370px){
+ .ticks button{font-size:11px;width:44px}
+ .canvas{margin-right:22px;margin-left:34px}
+ .reading{font-size:13px}
+ .reading strong{font-size:18px}
+ .highlight{padding:16px}
+ .highlight .actions a{font-size:13px}
+ .switch button{font-size:13px;padding-inline:4px}
+ .emailrow{font-size:14px}
+}
+
+
+.ruler span{white-space:nowrap;line-height:1.3}
+.exphead .tag{display:block;font-size:11px;margin-bottom:5px}
+.plot,.ticks,.measurements{min-width:0}
+.ticks button{white-space:nowrap}
+@media(max-width:370px){.ruler span{font-size:10px}.values table{font-size:12px}}
+
+
+.reading strong,.row strong,.measureTitle,.difference{font-variant-numeric:tabular-nums}
+.reading strong,.row strong,.ticks button{white-space:nowrap;flex-shrink:0}
+.reading span{min-width:0}
+@media(max-width:370px){
+ .exphead figcaption{font-size:18px}
+ .exphead .tag{letter-spacing:.05em;font-size:10px}
+ .reading span{line-height:1.35}
+ .reading{gap:6px}
+ .ticks button{padding-inline:0}
+}

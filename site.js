@@ -81,6 +81,55 @@ for(const button of document.querySelectorAll('button.copy')){
   });
 }
 
+// Keep both conditions and their tables readable when scripts are unavailable.
+for(const graph of document.querySelectorAll('.explore')){
+  const modes=graph.querySelectorAll('.switch button');
+  const views=graph.querySelectorAll('.testview');
+  const activate=index=>{
+    modes.forEach((btn,i)=>btn.setAttribute('aria-pressed',String(i===index)));
+    views.forEach((view,i)=>view.hidden=i!==index);
+  };
+  modes.forEach((btn,i)=>btn.addEventListener('click',()=>activate(i)));
+  activate([...modes].findIndex(btn=>btn.getAttribute('aria-pressed')==='true'));
+  graph.classList.add('interactive');
+  views.forEach((view,mode)=>{
+    const rows=view.querySelectorAll('tbody tr');
+    const readouts=view.querySelectorAll('.reading strong');
+    const ticks=view.querySelectorAll('.ticks button');
+    const noise=view.querySelector('.measureTitle').textContent.includes('noise');
+    function select(i){
+      const [label,...values]=[...rows[i].cells].map(c=>c.textContent);
+      const title=i===0?'Clean signals':mode?'Spectral tilt · '+label+' cutoff':label+' amplitude reduction'+(noise?' + noise':'');
+      view.querySelector('.measureTitle').textContent=title;
+      readouts.forEach((r,k)=>r.textContent=values[k]);
+      const diff=parseFloat(values[0])-parseFloat(values[1]);
+      view.querySelector('.difference').textContent='Difference of '+diff.toFixed(2)+' percentage points';
+      view.style.setProperty('--pos',i*25+'%');
+      ticks.forEach((btn,k)=>btn.setAttribute('aria-pressed',String(k===i)));
+      view.querySelectorAll('.marker').forEach((el,k)=>el.classList.toggle('chosen',k%5===i));
+    }
+    ticks.forEach((btn,i)=>btn.addEventListener('click',()=>select(i)));
+    select(4);
+  });
+}
+for(const button of document.querySelectorAll('.copy-mail')){
+  button.hidden=false;
+  button.addEventListener('click',async()=>{
+    const address=button.previousElementSibling;
+    try{
+      await navigator.clipboard.writeText(address.textContent);
+      button.textContent='Copied';
+    }catch{
+      const range=document.createRange();
+      range.selectNodeContents(address);
+      getSelection().removeAllRanges();
+      getSelection().addRange(range);
+      button.textContent='Selected';
+    }
+    setTimeout(()=>button.textContent='Copy',2200);
+  });
+}
+
 /* Formspree AJAX form: stays on the current page and reports success/error */
 document.addEventListener('DOMContentLoaded',()=>{
   const form=document.querySelector('[data-formspree=academic-contact-form]');

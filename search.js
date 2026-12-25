@@ -2,7 +2,7 @@ window.portfolioIndex = [
   [
     "index.html",
     "Home",
-    "PhD applicant in neural engineering and AI for healthcare. I study EEG and surface EMG to improve movement recognition in wearable rehabilitation systems."
+    "PhD applicant in AI for healthcare and biomedical signal processing. I study EEG and surface EMG to improve movement recognition in wearable rehabilitation systems."
   ],
   [
     "index.html#interests",

@@ -2,42 +2,52 @@ window.portfolioIndex = [
   [
     "index.html",
     "Home",
-    "Aliasghar Bagheri Tirtashi, PhD applicant in neural engineering. I study brain and muscle signals for hand gesture recognition and rehabilitation."
+    "PhD applicant in neural engineering and AI for healthcare. I study EEG and surface EMG to improve movement recognition in wearable rehabilitation systems."
   ],
   [
     "index.html#interests",
-    "Research interests and PhD goals",
-    "wearable rehabilitation brain computer interfaces neural engineering AI healthcare physiological time series"
+    "PhD research directions",
+    "wearables wearable rehabilitation AI healthcare multimodal self-supervised learning adaptation calibration BCI brain computer interface neural decoding physiological time series research interests"
   ],
   [
     "projects.html",
     "Research",
-    "Gesture recognition, neural decoding, signal fusion, fatigue simulations and visual neuroscience."
+    "EEG and sEMG fusion, wearable biosignals, hand gesture recognition, eye movements and model comparisons."
   ],
   [
     "projects.html#research-1",
-    "EEG–sEMG fusion",
-    "master thesis AI EEG EMG gesture cross-attention neural decoding CNN biosignal brain rehabilitation wavelet coherence ICA F7 FC6 C3 g.tec Noraxon"
+    "EEG and sEMG fusion",
+    "Master thesis attention gesture brain EEG EMG CNN wavelet coherence ICA"
   ],
   [
     "projects.html#research-2",
     "Fatigue robustness",
-    "sEMG GRU CNN gesture simulated fatigue recognition muscle spectral tilt wearable"
+    "GRU CNN sEMG amplitude spectral tilt gesture muscle"
   ],
   [
     "projects.html#research-3",
     "Microsaccades",
-    "visual neuroscience eye movements rodents gaze undergraduate"
+    "undergraduate visual neuroscience gaze eye movements rodents"
+  ],
+  [
+    "projects.html#next",
+    "Limitations and next experiments",
+    "new users wearable calibration validation electrode displacement"
+  ],
+  [
+    "projects.html#code",
+    "Code examples",
+    "python notebooks GitHub synthetic signals data download NumPy processing cross attention"
   ],
   [
     "projects.html#results-1",
     "Fusion results · ICBME",
-    "compare models gesture accuracy amplitude spectral tilt data graphs results 92.45 89.78 88.46 86.1 78.05 86.08 84.98 83.8 71.6 36.8 92.45 88.92 85.21 80.72 75.46 86.08 81.74 75.65 63.56 43.18"
+    "compare models gesture accuracy amplitude spectral tilt data graphs results 92.45 89.78 88.46 86.10 78.05 91.58 87.87 86.52 81.86 72.50 89.18 86.21 84.56 79.82 66.24 88.94 86.28 85.02 74.52 39.82 86.08 84.98 83.80 71.60 36.80 92.45 88.92 85.21 80.72 75.46 91.58 85.74 82.94 77.47 66.71 89.18 83.76 80.11 72.19 63.74 88.94 84.62 77.00 64.94 47.44 86.08 81.74 75.65 63.56 43.18"
   ],
   [
     "projects.html#results-2",
     "sEMG results · ICEE",
-    "compare models gesture accuracy amplitude spectral tilt data graphs results 97.57 96.83 96.07 88.11 65.19 94.07 90.06 75.3 43.9 29.21 97.57 93.59 91.7 89.05 84.58 94.07 67.01 61.58 57.73 53.81"
+    "compare models gesture accuracy amplitude spectral tilt data graphs results 97.57 96.83 96.07 88.11 65.19 98.23 95.49 81.21 40.56 27.19 95.44 95.63 94.80 78.77 49.73 94.07 90.06 75.30 43.90 29.21 97.57 93.59 91.70 89.05 84.58 98.23 71.50 66.91 62.20 57.16 95.44 86.07 83.97 81.52 78.23 94.07 67.01 61.58 57.73 53.81"
   ],
   [
     "publications.html#paper-icee",
@@ -52,7 +62,7 @@ window.portfolioIndex = [
   [
     "publications.html",
     "Publications",
-    "Peer-reviewed research on sEMG and multimodal learning by Aliasghar Bagheri Tirtashi."
+    "Conference papers, study summaries, supplementary results, citations and illustrative code."
   ],
   [
     "about.html#education",
@@ -67,7 +77,7 @@ window.portfolioIndex = [
   [
     "about.html#teaching",
     "Teaching",
-    "  2025–2026  Teaching assistant · Sharif University of Technology   Head TA — Introduction to Biomedical Engineering and Introduction to Biomedical Engineering Laboratory  TA — Learning in Brain and Machine  TA — Introduction to Electrical Engineering     2022–2023  Teaching assistant · University of Tehran   TA — Engineering Probability and Statistics  TA — Machine Learning  TA — Linear Control Systems  TA — Operations Research  TA — Principles of Management   "
+    "  2025–2026 · Sharif University of Technology  Head teaching assistant  I served as head TA for both Introduction to Biomedical Engineering and its laboratory course, covering the subject in classroom and practical settings.  I also assisted with Learning in Brain and Machine and Introduction to Electrical Engineering.  \n  2022–2023 · University of Tehran  Teaching assistant  I assisted with five courses spanning engineering and management.   Courses   Engineering Probability and Statistics  Machine Learning  Linear Control Systems  Operations Research  Principles of Management    "
   ],
   [
     "about.html#skills",
@@ -77,17 +87,22 @@ window.portfolioIndex = [
   [
     "about.html#work",
     "Professional experience",
-    "  Sep 2026 – Present · Remote · Canada  Applied AI & Data Scientist · Peekage  I implement AI platforms and analyze customer data to help Peekage and its clients understand customer behavior.    Jan 2026 – Sep 2026 · On-site · Tehran, Iran  Customer Support Data Analyst · Okala  Analyzed customer-support demand and service performance to support staffing forecasts and operational decisions.    Mar 2024 – Oct 2024 · On-site · Tehran, Iran  Data Analyst · Okala  Developed call-center KPI dashboards, analyzed performance trends, and supported operational reporting.    Mar 2024 – Oct 2024 · On-site · Tehran, Iran  Data Analyst · TapsiFood  Worked on KPI reporting, predictive analysis, and customer-support performance insights.  "
-  ],
-  [
-    "about.html#beyond",
-    "Beyond research",
-    "movies TV series music Persian cinema television Inglourious Basterds Gone Girl Se7en Past Lives The Social Network The Big Bang Theory Young Sheldon Sherlock How I Met Your Mother Dexter Shrinking Homayoun Shajarian Arman Garshasbi Alireza Ghorbani"
+    "  Sep 2026 – Present · Remote · Canada  Applied AI & Data Scientist · Peekage  I implement AI platforms for customer research. I also analyze how customers behave and share those patterns with Peekage and its clients.    Jan 2026 – Sep 2026 · On-site · Tehran, Iran  Customer Support Data Analyst · Okala  Analyzed customer-support demand and service performance to support staffing forecasts and operational decisions.    Mar 2024 – Oct 2024 · On-site · Tehran, Iran  Data Analyst · Okala  Developed call-center KPI dashboards, analyzed performance trends, and supported operational reporting.    Mar 2024 – Oct 2024 · On-site · Tehran, Iran  Data Analyst · TapsiFood  Worked on KPI reporting, predictive analysis, and customer-support performance insights.  "
   ],
   [
     "about.html",
     "About",
-    "Education, teaching, engineering skills, industry roles and personal interests."
+    "Bioelectric engineering, academic honors, teaching, technical skills and applied AI experience."
+  ],
+  [
+    "beyond.html",
+    "Beyond research",
+    "Films, television series and Persian music I enjoy."
+  ],
+  [
+    "beyond.html#gallery",
+    "Movies, TV series and Persian music",
+    "cinema television ratings artists Inglourious Basterds Gone Girl Se7en Past Lives The Social Network The Big Bang Theory Young Sheldon Sherlock How I Met Your Mother Dexter Shrinking Homayoun Shajarian Arman Garshasbi Alireza Ghorbani"
   ],
   [
     "contact.html",

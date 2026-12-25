@@ -1,10 +1,13 @@
 # Aliasghar Bagheri Tirtashi
-Static portfolio for aliasgharbagheri.com. Open index.html locally or serve this directory with a static web server. No build step or package install is required.
+Static academic portfolio at https://aliasgharbagheri.com/. Serve the directory with a static server. No build step is required. The site includes Home, Research, Publications, About, Beyond research and Contact. Keep CNAME and CV.pdf when deploying. The contact form uses the live Formspree endpoint.
 
-The main pages are index, projects, publications, about and contact. Existing education, experience, professional and beyond links redirect to sections in About. Update search.js alongside changes to the pages. Keep the CV.pdf filename and CNAME when deploying. The existing Formspree endpoint is active. Use a test endpoint for form testing.
+## Data and code
+The interactive figures read the HTML tables in projects.html. The two results CSVs transcribe ICBME Tables II and III and ICEE Tables II and IV. Synchronize the data tables, CSV files, home comparisons, and search.js when editing a study. The public EEG and sEMG illustrations have independent scales and credits on the Research page. Study data, weights and manuscripts are excluded.
 
-Inter and Source Serif 4 are bundled under the SIL Open Font License. See inter-license.txt and source-serif-license.txt. The EEG and sEMG example plots are independently scaled excerpts credited on the Research page. Third-party artwork in Beyond research loads from the original remote providers. The original site owner supplied the profile image and CV.
+Three independent Python and notebook demonstrations use synthetic data. Each directory includes instructions and example outputs.
 
-The results charts use the robustness tables from ICBME 2026 (II, III) and ICEE 2026 (II, IV). Each comparison stays within one paper. The chart controls read the HTML tables for point values. Update the static SVG plots, initial readouts and mini charts as well if any results change.
+- [Cross-attention](eeg-emg-cross-attention/)
+- [Fatigue simulation](semg-fatigue-robustness/)
+- [Signal processing](biosignal-processing-toolkit/)
 
-The defaults are Indigo and Inter. To change the published appearance, edit the data-palette and data-face attributes on the html element of the five main pages. Palette choices are indigo, garnet, evergreen and original. Heading choices are source, inter and georgia. The appearance controls are only in the separate preview.
+Inter and Source Serif 4 are bundled under the SIL Open Font License. Indigo and Inter are the site defaults. Remote gallery images are loaded from their original providers.

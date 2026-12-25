@@ -55,14 +55,6 @@ document.addEventListener('keydown',e=>{
     openSearch();
   }
 });
-for(const group of document.querySelectorAll('.architecture')){
-  for(const btn of group.querySelectorAll('button')){
-    btn.addEventListener('click',()=>{
-      for(const peer of group.querySelectorAll('button'))peer.setAttribute('aria-pressed',String(btn===peer));
-      group.querySelector('p').textContent=btn.dataset.note;
-    });
-  }
-}
 for(const button of document.querySelectorAll('button.copy')){
   const original=button.innerHTML;
   button.addEventListener('click',async()=>{
@@ -81,37 +73,71 @@ for(const button of document.querySelectorAll('button.copy')){
   });
 }
 
-// Keep both conditions and their tables readable when scripts are unavailable.
-for(const graph of document.querySelectorAll('.explore')){
-  const modes=graph.querySelectorAll('.switch button');
-  const views=graph.querySelectorAll('.testview');
-  const activate=index=>{
-    modes.forEach((btn,i)=>btn.setAttribute('aria-pressed',String(i===index)));
-    views.forEach((view,i)=>view.hidden=i!==index);
-  };
-  modes.forEach((btn,i)=>btn.addEventListener('click',()=>activate(i)));
-  activate([...modes].findIndex(btn=>btn.getAttribute('aria-pressed')==='true'));
-  graph.classList.add('interactive');
-  views.forEach((view,mode)=>{
+
+// Read numerical values directly from the accessible results tables.
+for(const g of document.querySelectorAll('.explore')){
+  const models=[...g.querySelectorAll('select')];
+  const modes=[...g.querySelectorAll('.switch button')];
+  const tests=[...g.querySelectorAll('.testview')];
+  let active=modes.findIndex(b=>b.getAttribute('aria-pressed')==='true');
+  const positions=[4,4];
+  function draw(){
+    modes.forEach((b,j)=>b.setAttribute('aria-pressed',String(j===active)));
+    tests.forEach((v,j)=>v.hidden=j!==active);
+    const view=tests[active], k=positions[active];
     const rows=view.querySelectorAll('tbody tr');
-    const readouts=view.querySelectorAll('.reading strong');
-    const ticks=view.querySelectorAll('.ticks button');
-    const noise=view.querySelector('.measureTitle').textContent.includes('noise');
-    function select(i){
-      const [label,...values]=[...rows[i].cells].map(c=>c.textContent);
-      const title=i===0?'Clean signals':mode?'Spectral tilt · '+label+' cutoff':label+' amplitude reduction'+(noise?' + noise':'');
-      view.querySelector('.measureTitle').textContent=title;
-      readouts.forEach((r,k)=>r.textContent=values[k]);
-      const diff=parseFloat(values[0])-parseFloat(values[1]);
-      view.querySelector('.difference').textContent='Difference of '+diff.toFixed(2)+' percentage points';
-      view.style.setProperty('--pos',i*25+'%');
-      ticks.forEach((btn,k)=>btn.setAttribute('aria-pressed',String(k===i)));
-      view.querySelectorAll('.marker').forEach((el,k)=>el.classList.toggle('chosen',k%5===i));
-    }
-    ticks.forEach((btn,i)=>btn.addEventListener('click',()=>select(i)));
-    select(4);
-  });
+    const canvas=view.querySelector('.canvas');
+    const ticks=[...view.querySelectorAll('.ticks button')];
+    ticks.forEach((b,j)=>b.setAttribute('aria-pressed',String(k===j)));
+    view.style.setProperty('--pos',(25*k)+'%');
+    const unit=ticks[k].textContent;
+    view.querySelector('.measureTitle').textContent=!k?'Clean signals':active?unit+' cutoff':unit+' '+view.getAttribute('aria-label').toLowerCase();
+    canvas.querySelectorAll('.marker').forEach(n=>n.remove());
+    const values=models.map((picker,j)=>{
+      const cells=rows[picker.selectedIndex].cells;
+      const data=Array.from(cells).slice(1).map(c=>parseFloat(c.textContent));
+      const row=view.querySelector('.reading.c'+j);
+      row.querySelector('span').textContent=cells[0].textContent;
+      row.querySelector('strong').textContent=cells[k+1].textContent;
+      canvas.querySelector('.curve.c'+j).setAttribute('points',data.map((v,i)=>[100*i,100-v].join(',')).join(' '));
+      data.forEach((v,i)=>{
+        const pt=document.createElement('div');
+        pt.className='marker c'+j+(k===i?' chosen':'');
+        pt.style.left=i*25+'%';
+        pt.style.top=(100-v)+'%';
+        canvas.append(pt);
+      });
+      return data[k];
+    });
+    const delta=values[0]-values[1];
+    view.querySelector('.difference').textContent=delta===0?'Equal accuracy':'Model '+(delta>0?'A':'B')+' leads by '+Math.abs(delta).toFixed(2)+' percentage points';
+  }
+  models.forEach((s,j)=>s.addEventListener('change',()=>{
+    const other=models[1-j];
+    if(s.selectedIndex===other.selectedIndex)other.selectedIndex=Number(s.dataset.previous);
+    models.forEach(el=>el.dataset.previous=el.selectedIndex);
+    draw();
+  }));
+  models.forEach(el=>el.dataset.previous=el.selectedIndex);
+  modes.forEach((b,i)=>b.addEventListener('click',()=>{active=i;draw()}));
+  tests.forEach((v,i)=>v.querySelectorAll('.ticks button').forEach((b,k)=>b.addEventListener('click',()=>{
+    positions[i]=k;draw();
+  })));
+  draw();
+  g.classList.add('interactive');
 }
+function revealTarget(){
+  const node=document.getElementById(location.hash.slice(1));
+  if(node?.tagName==='DETAILS')node.open=true;
+}
+window.addEventListener('hashchange',revealTarget);
+revealTarget();
+const topLink=document.querySelector('.to-top');
+const headUp=document.querySelector('.head-up');
+function showTop(){headUp.hidden=topLink.hidden=scrollY<innerHeight*.85}
+window.addEventListener('scroll',showTop,{passive:true});
+showTop();
+
 for(const button of document.querySelectorAll('.copy-mail')){
   button.hidden=false;
   button.addEventListener('click',async()=>{

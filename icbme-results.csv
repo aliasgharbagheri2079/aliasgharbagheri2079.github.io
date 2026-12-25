@@ -1,0 +1,51 @@
+Study,Table,Test,Condition,Model,Accuracy (%)
+ICBME 2026,II,Amplitude reduction,Clean,EEG + sEMG · Cross-attention,92.45
+ICBME 2026,II,Amplitude reduction,10%,EEG + sEMG · Cross-attention,89.78
+ICBME 2026,II,Amplitude reduction,20%,EEG + sEMG · Cross-attention,88.46
+ICBME 2026,II,Amplitude reduction,50%,EEG + sEMG · Cross-attention,86.10
+ICBME 2026,II,Amplitude reduction,80%,EEG + sEMG · Cross-attention,78.05
+ICBME 2026,II,Amplitude reduction,Clean,EEG + sEMG · CNN + self-attention,91.58
+ICBME 2026,II,Amplitude reduction,10%,EEG + sEMG · CNN + self-attention,87.87
+ICBME 2026,II,Amplitude reduction,20%,EEG + sEMG · CNN + self-attention,86.52
+ICBME 2026,II,Amplitude reduction,50%,EEG + sEMG · CNN + self-attention,81.86
+ICBME 2026,II,Amplitude reduction,80%,EEG + sEMG · CNN + self-attention,72.50
+ICBME 2026,II,Amplitude reduction,Clean,EEG + sEMG · CNN,89.18
+ICBME 2026,II,Amplitude reduction,10%,EEG + sEMG · CNN,86.21
+ICBME 2026,II,Amplitude reduction,20%,EEG + sEMG · CNN,84.56
+ICBME 2026,II,Amplitude reduction,50%,EEG + sEMG · CNN,79.82
+ICBME 2026,II,Amplitude reduction,80%,EEG + sEMG · CNN,66.24
+ICBME 2026,II,Amplitude reduction,Clean,sEMG · CNN + self-attention,88.94
+ICBME 2026,II,Amplitude reduction,10%,sEMG · CNN + self-attention,86.28
+ICBME 2026,II,Amplitude reduction,20%,sEMG · CNN + self-attention,85.02
+ICBME 2026,II,Amplitude reduction,50%,sEMG · CNN + self-attention,74.52
+ICBME 2026,II,Amplitude reduction,80%,sEMG · CNN + self-attention,39.82
+ICBME 2026,II,Amplitude reduction,Clean,sEMG · CNN,86.08
+ICBME 2026,II,Amplitude reduction,10%,sEMG · CNN,84.98
+ICBME 2026,II,Amplitude reduction,20%,sEMG · CNN,83.80
+ICBME 2026,II,Amplitude reduction,50%,sEMG · CNN,71.60
+ICBME 2026,II,Amplitude reduction,80%,sEMG · CNN,36.80
+ICBME 2026,III,Spectral cutoff,Clean,EEG + sEMG · Cross-attention,92.45
+ICBME 2026,III,Spectral cutoff,220 Hz,EEG + sEMG · Cross-attention,88.92
+ICBME 2026,III,Spectral cutoff,170 Hz,EEG + sEMG · Cross-attention,85.21
+ICBME 2026,III,Spectral cutoff,120 Hz,EEG + sEMG · Cross-attention,80.72
+ICBME 2026,III,Spectral cutoff,70 Hz,EEG + sEMG · Cross-attention,75.46
+ICBME 2026,III,Spectral cutoff,Clean,EEG + sEMG · CNN + self-attention,91.58
+ICBME 2026,III,Spectral cutoff,220 Hz,EEG + sEMG · CNN + self-attention,85.74
+ICBME 2026,III,Spectral cutoff,170 Hz,EEG + sEMG · CNN + self-attention,82.94
+ICBME 2026,III,Spectral cutoff,120 Hz,EEG + sEMG · CNN + self-attention,77.47
+ICBME 2026,III,Spectral cutoff,70 Hz,EEG + sEMG · CNN + self-attention,66.71
+ICBME 2026,III,Spectral cutoff,Clean,EEG + sEMG · CNN,89.18
+ICBME 2026,III,Spectral cutoff,220 Hz,EEG + sEMG · CNN,83.76
+ICBME 2026,III,Spectral cutoff,170 Hz,EEG + sEMG · CNN,80.11
+ICBME 2026,III,Spectral cutoff,120 Hz,EEG + sEMG · CNN,72.19
+ICBME 2026,III,Spectral cutoff,70 Hz,EEG + sEMG · CNN,63.74
+ICBME 2026,III,Spectral cutoff,Clean,sEMG · CNN + self-attention,88.94
+ICBME 2026,III,Spectral cutoff,220 Hz,sEMG · CNN + self-attention,84.62
+ICBME 2026,III,Spectral cutoff,170 Hz,sEMG · CNN + self-attention,77.00
+ICBME 2026,III,Spectral cutoff,120 Hz,sEMG · CNN + self-attention,64.94
+ICBME 2026,III,Spectral cutoff,70 Hz,sEMG · CNN + self-attention,47.44
+ICBME 2026,III,Spectral cutoff,Clean,sEMG · CNN,86.08
+ICBME 2026,III,Spectral cutoff,220 Hz,sEMG · CNN,81.74
+ICBME 2026,III,Spectral cutoff,170 Hz,sEMG · CNN,75.65
+ICBME 2026,III,Spectral cutoff,120 Hz,sEMG · CNN,63.56
+ICBME 2026,III,Spectral cutoff,70 Hz,sEMG · CNN,43.18

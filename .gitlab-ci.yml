@@ -2,7 +2,7 @@ pages:
   stage: deploy
   script:
     - mkdir -p public
-    - cp *.html *.css *.js *.jpg *.pdf *.woff2 *.svg *-license.txt CNAME public/
+    - cp *.html *.css *.js *.jpg *.pdf *.woff2 *.svg *.zip *.csv *-license.txt CNAME public/
   artifacts:
     paths:
       - public

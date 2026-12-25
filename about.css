@@ -1,0 +1,73 @@
+.bio {max-width:1024px;font-size:16px;line-height:1.6}
+.bio .biohead {display:grid;grid-template-columns:1fr 144px;column-gap:7%;align-content:center;padding:33px 0 30px}
+.bio .biohead img {grid-area:1 / 2 / 3 / 3;align-self:center;display:block;border-radius:50%;object-fit:cover;object-position:50% 44%;width:144px;height:144px;padding:4px;background:var(--surface);border:1px solid var(--edge)}
+:root .bio .biohead h1 {font-size:clamp(34px,4vw,48px);align-self:end}
+.bio .biohead p {font-size:17px;max-width:74ch;margin-top:12px}
+:root .bio h2 {font-size:clamp(21px,2.1vw,26px);line-height:1.23;letter-spacing:-.033em}
+:root .bio h3 {font-size:19px;line-height:1.32;letter-spacing:-.025em}
+.bio p {max-width:75ch}
+.bio .education {padding:27px 0 19px}
+.degrees {display:grid;grid-template-columns:1fr 1fr;margin-top:19px}
+.degrees article {display:flex;flex-direction:column;align-items:start;min-width:0;padding-right:clamp(20px,3.2vw,46px)}
+.degrees article+article {padding-left:clamp(20px,3.2vw,46px);padding-right:0;border-left:1px solid var(--line)}
+.bio #skills>div {display:block}
+.bio #skills p {font-size:inherit}
+.bio #honors h3 {color:var(--ink)}
+.bio .degree-meta {display:flex;align-items:center;font-size:14px;font-weight:680;color:var(--accent);letter-spacing:0;margin-bottom:5px;gap:10px}
+.degree-meta span {color:var(--soft);font-weight:500;font-variant-numeric:tabular-nums;font-size:13px;border-left:1px solid var(--edge);padding-left:10px;line-height:1}
+:root .bio .degrees h3 {font-size:clamp(19px,1.8vw,22px)}
+.degrees p {font-size:15px;margin:6px 0 0}
+.degrees .grade {white-space:nowrap}
+.degrees .grade:before {content:" · ";color:var(--soft)}
+.bio .mentor {text-underline-offset:3px;text-decoration-color:var(--edge)}
+.bio .mentor:hover {text-decoration-color:currentColor}
+.bio .topic,.bio summary {display:flex;min-height:44px;align-items:center;gap:7px;width:fit-content;font-size:14px;font-weight:600;line-height:1.4;text-decoration:none;margin-top:3px;padding:6px 0}
+.bio .topic:hover,.bio summary:hover {text-decoration:underline;color:var(--ink)}
+.bio .topic svg {width:17px;height:17px}
+.degrees p:last-of-type {margin:12px 0 4px}
+.degrees .topic {margin-top:auto}
+.bio-row {display:grid;grid-template-columns:24% minmax(0,1fr);gap:5%;border-top:1px solid var(--line);padding:27px 0 16px}
+.bio-row p+p {margin-top:8px}
+.bio .when {font-size:14px;color:var(--soft);margin:4px 0}
+.bio details {margin:0;max-width:100%;border:none}
+.bio summary {list-style:none}
+.bio summary::-webkit-details-marker {display:none}
+.bio summary:after {content:"+";font-size:18px;line-height:1}
+.bio details[open]>summary:after {content:"−"}
+.past {margin:4px 0 12px;padding:3px 0 3px 18px;border-left:2px solid var(--edge)}
+:root .bio .past h3 {font-size:16px;margin-bottom:6px}
+:root .bio .past p+h3 {margin-top:18px}
+.past p {font-size:15px}
+.bio ~ footer {margin-top:10px}
+@media(max-width:960px) {
+ .bio .biohead {column-gap:4%;grid-template-columns:1fr 122px}
+ .bio .biohead img {width:122px;height:122px}
+ .degrees .grade {display:block}
+ .degrees .grade:before {content:none}
+ .bio-row {grid-template-columns:25% 1fr;gap:4%}
+}
+@media(max-width:780px) {
+ .bio,.bio .biohead p {font-size:15.5px}
+ .bio .biohead {padding:20px 0 22px;grid-template-columns:1fr 72px}
+ .bio .biohead img {height:72px;width:72px;grid-area:1 / 2;padding:3px}
+ :root .bio .biohead h1 {align-self:center}
+ .bio .biohead p {grid-column:1/-1;margin-top:9px}
+ .bio .education {padding:20px 0 10px}
+ .degrees {display:block;margin-top:14px}
+ .degrees article {padding:0}
+ .degrees article+article {padding:15px 0 0;margin-top:8px;border:0;border-top:1px solid var(--line)}
+ .degrees p {margin-top:4px}
+ .degrees p:last-of-type {margin:7px 0 0}
+ .bio-row {display:block;padding:20px 0 10px}
+ .bio-row h2 {margin-bottom:12px}
+ :root .bio .bio-row h3 {font-size:17px}
+ .bio .degree-meta {margin-bottom:3px}
+}
+@media(min-width:445px) and (max-width:780px) {
+ .degrees .grade {display:inline}
+ .degrees .grade:before {content:" · "}
+}
+@media(max-width:370px) {
+ .bio .biohead img {width:62px;height:62px;justify-self:end}
+ .bio .topic,.bio summary {font-size:13px}
+}

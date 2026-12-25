@@ -71,28 +71,28 @@ window.portfolioIndex = [
   ],
   [
     "about.html#honors",
-    "Academic honors",
-    "  2024 · Electrical engineering  23rd among approximately 8,600 candidates  National master’s entrance examination in electrical engineering, Iran  \n  2018 · University admission  72nd among approximately 150,000 candidates  Iranian National University Entrance Examination  "
+    "Entrance exam rankings",
+    "Academic honors 2024 M.Sc. electrical engineering 23rd 8,600 8600 2018 B.Sc. 72nd 150,000 150000 national entrance examinations Iran"
   ],
   [
     "about.html#teaching",
     "Teaching",
-    "  2025–2026 · Sharif University of Technology  Head teaching assistant  I served as head TA for both Introduction to Biomedical Engineering and its laboratory course, covering the subject in classroom and practical settings.  I also assisted with Learning in Brain and Machine and Introduction to Electrical Engineering.  \n  2022–2023 · University of Tehran  Teaching assistant  I assisted with five courses spanning engineering and management.   Courses   Engineering Probability and Statistics  Machine Learning  Linear Control Systems  Operations Research  Principles of Management    "
+    "Teaching I was head teaching assistant for Introduction to Biomedical Engineering and its lab at Sharif. At the University of Tehran, I helped teach five courses, including Machine Learning and Engineering Probability and Statistics. Courses and dates Sharif University of Technology · 2025–2026 Head TA · Introduction to Biomedical Engineering and its laboratory course TA · Learning in Brain and Machine, Introduction to Electrical Engineering University of Tehran · 2022–2023 TA · Engineering Probability and Statistics, Machine Learning, Linear Control Systems, Operations Research, Principles of Management"
   ],
   [
     "about.html#skills",
-    "Technical skills",
-    "  Biomedical Signal Processing  EEG and sEMG acquisition with g.tec and Noraxon, filtering, independent component analysis, synchronization, wavelet coherence, channel selection, and time–frequency analysis.    AI for Biosignals  CNNs, GRUs, self-attention, cross-attention, multimodal fusion, and physiological time-series modeling and evaluation.    Research Computing  Python, MATLAB, TensorFlow/Keras, PyTorch, scikit-learn, NumPy, pandas, Matplotlib, Google Colab, Jupyter, and LaTeX.    AI Development  RAG, MCP, LangChain, Claude Code, and integration with AI APIs from OpenAI, Anthropic, and Google.  "
+    "Research skills",
+    "Research skills I synchronized EEG and surface EMG recordings, selected channels using wavelet coherence and built attention models in TensorFlow and Keras. I tested how well the models handled simulated fatigue. View my two first-author papers sEMG technical skills signal processing"
   ],
   [
     "about.html#work",
-    "Professional experience",
-    "  Sep 2026 – Present · Remote · Canada  Applied AI & Data Scientist · Peekage  I implement AI platforms for customer research. I also analyze how customers behave and share those patterns with Peekage and its clients.    Jan 2026 – Sep 2026 · On-site · Tehran, Iran  Customer Support Data Analyst · Okala  Analyzed customer-support demand and service performance to support staffing forecasts and operational decisions.    Mar 2024 – Oct 2024 · On-site · Tehran, Iran  Data Analyst · Okala  Developed call-center KPI dashboards, analyzed performance trends, and supported operational reporting.    Mar 2024 – Oct 2024 · On-site · Tehran, Iran  Data Analyst · TapsiFood  Worked on KPI reporting, predictive analysis, and customer-support performance insights.  "
+    "Industry experience",
+    "Industry experience Applied AI & Data Scientist · Peekage Sep 2026 – present · Remote I build AI tools for customer research and analyze patterns in customer behavior. Earlier roles at Okala and TapsiFood Customer Support Data Analyst · Okala Jan – Sep 2026 · Tehran I analyzed support demand and service performance to inform staffing forecasts. Data Analyst · Okala Mar – Oct 2024 · Tehran I built call center dashboards and tracked service performance. Data Analyst · TapsiFood Mar – Oct 2024 · Tehran I analyzed customer support trends and reported performance indicators. professional experience"
   ],
   [
     "about.html",
     "About",
-    "Bioelectric engineering, academic honors, teaching, technical skills and applied AI experience."
+    "About me I started by studying tiny eye movements in rodents. At Sharif, I designed and ran a study to recognize hand gestures from brain and muscle signals. For my PhD, I want to find out how wearable rehabilitation devices can adapt to a new user with less calibration. Bioelectric engineering education academic honors teaching research skills applied AI industry experience"
   ],
   [
     "beyond.html",

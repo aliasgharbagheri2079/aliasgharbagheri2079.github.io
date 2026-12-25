@@ -35,7 +35,10 @@ function search(){
     const a=document.createElement('a');
     a.href=url;
     a.textContent=label;
-    a.addEventListener('click',()=>dialog.close());
+    a.addEventListener('click',()=>{
+      dialog.close();
+      if(a.href===location.href)revealTarget();
+    });
     results.append(a);
   }
 }
@@ -128,7 +131,8 @@ for(const g of document.querySelectorAll('.explore')){
 }
 function revealTarget(){
   const node=document.getElementById(location.hash.slice(1));
-  if(node?.tagName==='DETAILS')node.open=true;
+  const panel=node?.matches('.bio-row')?node.querySelector('details'):node;
+  if(panel?.tagName==='DETAILS')panel.open=true;
 }
 window.addEventListener('hashchange',revealTarget);
 revealTarget();

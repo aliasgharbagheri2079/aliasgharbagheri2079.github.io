@@ -1,0 +1,76 @@
+/* Minimal research and publication layouts. Shared colors, type and navigation come from style.css. */
+.academic {max-width:1024px;font-size:16px;line-height:1.6}
+.academic .pagehead {padding:36px 0 30px}
+.academic .pagehead h1 {font-size:clamp(34px,4vw,48px)}
+.academic .pagehead p {font-size:17px;max-width:75ch;margin-top:12px}
+.academic .tag {color:var(--accent);font-size:12px;letter-spacing:.085em}
+.entry {padding:28px 0 22px}
+.entry + .entry,.academic .extras {border-top:1px solid var(--line)}
+:root[data-face=inter] .entry h2 {margin:6px 0 10px;font-size:clamp(21px,2.2vw,26px);letter-spacing:-.032em;line-height:1.26}
+.entry p {max-width:74ch}
+.entry p+p {margin-top:9px}
+.overview {display:grid;grid-template-columns:minmax(0,1fr) minmax(305px,32%);gap:5%;align-items:start}
+.miniplot {padding:18px 19px;background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:none;font-size:14px;margin-top:4px}
+.miniplot figcaption {font-size:15px;font-weight:630;margin:0}
+.resultbar {display:grid;grid-template-columns:1fr auto;gap:5px;margin-top:13px}
+.resultbar strong {font-variant-numeric:tabular-nums}
+.resultbar i {grid-column:1/-1;background:var(--wash);height:7px;border-radius:8px;overflow:hidden}
+.resultbar i:before {content:"";display:block;width:var(--value);height:100%;background:var(--accent);border-radius:8px}
+.resultbar:last-child i:before {background:var(--secondary)}
+.publication {max-width:880px}
+.publication h2 {max-width:56ch}
+.authors {font-size:15px}
+.resources {display:flex;flex-wrap:wrap;align-items:center;gap:0 20px;margin-top:7px}
+.entrylinks>a,.resources a,.disclosure>summary {display:inline-flex;align-items:center;min-height:44px;font-size:14px;font-weight:600;text-decoration:none;gap:6px;padding:0}
+.entrylinks>a:hover,.resources a:hover,.disclosure>summary:hover {color:var(--ink);text-decoration:underline}
+.entrylinks>a svg {width:16px;height:16px}
+.disclosure {max-width:none;border:0;margin:0}
+.entrylinks {display:flow-root;margin-top:7px}
+.entrylinks>a {float:left;margin-right:20px}
+.disclosure>summary {display:flex;width:fit-content}
+.entrylinks .expanded {clear:both}
+.disclosure>summary {list-style:none}
+.disclosure>summary::-webkit-details-marker {display:none}
+.disclosure>summary:after {content:"+";font-size:18px;line-height:1}
+.disclosure[open]>summary:after {content:"−"}
+.expanded {min-width:0;padding:8px 0 10px}
+:root[data-face=inter] .expanded h3 {font-size:21px;margin:25px 0 12px}
+.expanded .split {margin:0;gap:4%;grid-template-columns:minmax(0,1fr) minmax(340px,38%);align-items:center}
+.expanded .explore {margin:0;box-shadow:none}
+.expanded .caveat {font-size:14px;color:var(--soft)}
+.citations {background:var(--wash);padding:18px 20px;border-radius:12px;max-width:100%}
+:root[data-face=inter] .citations h3 {font-size:16px;margin:18px 0 7px}
+:root[data-face=inter] .citations h3:first-child {margin-top:0}
+.citations .citation {max-width:100%;font-size:15px;margin:0}
+.citations pre.citation {white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px;line-height:1.6}
+.citations button.copy {margin-top:10px;color:var(--accent);font-size:14px}
+.academic .extras {padding:14px 0}
+.extras .signals {max-width:600px}
+.resource-row {display:flex;align-items:center;flex-wrap:wrap;gap:0 24px;max-width:640px;padding-top:10px}
+.resource-row .actions {margin:0 0 0 auto}
+@media(max-width:820px){
+ .overview,.expanded .split {grid-template-columns:100%;gap:16px}
+ .miniplot {margin:0;width:100%;max-width:490px}
+ .academic .pagehead {padding:24px 0 21px}
+ .academic,.academic .pagehead p {font-size:15.5px}
+ .entry {padding:21px 0 16px}
+ .entrylinks>a {margin-right:16px}
+ .resources {gap:0 16px}
+ .citations {padding:16px}
+}
+@media(max-width:450px){
+ .entrylinks>a,.disclosure>summary,.resources a {font-size:13px;gap:4px}
+ .entrylinks>a {margin-right:14px}
+ .resources {column-gap:14px}
+ .resultbar {font-size:13px}
+ .miniplot {padding:15px}
+ .resource-row .actions {margin:0;width:100%}
+}
+@media(max-width:355px){
+ .entrylinks>a {margin-right:10px}
+ .entrylinks>a svg {display:none}
+}
+@media print{
+ .academic .entry {break-inside:avoid}
+ .entrylinks,.academic .extras {display:none}
+}

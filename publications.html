@@ -3,10 +3,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Publications | Aliasghar Bagheri Tirtashi</title>
-<meta name="description" content="Conference papers, study summaries, supplementary results, citations and illustrative code.">
+<meta name="description" content="First-author conference papers on EEG and surface EMG for hand gesture recognition under simulated fatigue, with IEEE citations and BibTeX.">
 <link rel="canonical" href="https://aliasgharbagheri.com/publications.html">
 <meta property="og:title" content="Publications | Aliasghar Bagheri Tirtashi">
-<meta property="og:description" content="Conference papers, study summaries, supplementary results, citations and illustrative code.">
+<meta property="og:description" content="First-author conference papers on EEG and surface EMG for hand gesture recognition under simulated fatigue, with IEEE citations and BibTeX.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://aliasgharbagheri.com/publications.html">
 <meta property="og:image" content="https://aliasgharbagheri.com/profile.jpg">
@@ -14,7 +14,7 @@
 <link rel="preload" href="inter.woff2" as="font" type="font/woff2" crossorigin>
 <meta name="theme-color" content="#fafbfe">
 <script>try{document.documentElement.dataset.theme=localStorage.getItem('aliasghar-reading-mode')||'light'}catch{}</script>
-<link rel="stylesheet" href="style.css?v=5"><script defer src="search.js?v=6"></script><script defer src="site.js?v=5"></script>
+<link rel="stylesheet" href="style.css?v=5"><link rel="stylesheet" href="academic.css?v=10"><script defer src="search.js?v=6"></script><script defer src="site.js?v=5"></script>
 </head><body id="top">
 <a class="skip" href="#main-content">Skip to content</a>
 <header>
@@ -34,39 +34,23 @@
 <input type="search" id="query" placeholder="Try EEG, publications or teaching" autocomplete="off">
 <div id="results" aria-live="polite"></div>
 </dialog>
-<main id="main-content" class="wrap" tabindex="-1">
-<div class="pagehead">
-<h1>Publications</h1>
-<p>Two first-author papers with Mehran Jahed. Both studies use the same recordings from eight healthy adults. Each asks a different question about recognizing movement under simulated fatigue.</p>
-<nav aria-label="On this page"><a href="#paper-icee" class="">ICEE 2026</a><a href="#paper-icbme" class="">ICBME 2026</a>
-</nav></div>
-<article class="paper" id="paper-icee">
+<main id="main-content" class="wrap academic" tabindex="-1">
+<div class="pagehead"><h1>Publications</h1>
+<p>Two first-author conference papers on hand gesture recognition under simulated fatigue.</p></div>
+<article class="entry publication" id="paper-icee">
 <div class="tag">ICEE 2026 · Published</div>
 <h2>Fatigue-Resistant s-EMG Hand Gesture Recognition with Lightweight Recurrent–Attention Networks</h2>
-<p class="byline"><strong>Aliasghar Bagheri Tirtashi</strong> and Mehran Jahed · 34th International Conference on Electrical Engineering</p>
-<div class="split">
-<div>
-<div class="actions"><a href="https://ieeexplore.ieee.org/abstract/document/11710601" class="button" target="_blank" rel="noopener noreferrer">IEEE Xplore <svg class="icon out" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="https://doi.org/10.1109/ICEE70628.2026.11710601" class="" target="_blank" rel="noopener noreferrer">DOI <svg class="icon out" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="https://github.com/aliasgharbagheri2079/aliasgharbagheri2079.github.io/tree/main/semg-fatigue-robustness" class="" target="_blank" rel="noopener noreferrer">Example code <svg class="icon out" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
-<h3>Study summary</h3>
-<p>We tested four neural networks and six classical classifiers on 250 ms forearm recordings. A CNN with attention performed best on clean data at 98.23%. The GRU with attention was more robust to simulated fatigue, reaching 84.58% at the strongest spectral tilt.</p>
-<p><strong>My contribution</strong> · I prepared the sEMG windows, implemented the classifiers and simulations, compared participant-level performance and wrote the manuscript.</p>
-<div class="actions"><a href="projects.html#results-2" class="action">Compare results<svg class="icon arrow" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a><a href="icee-results.csv" class="">Results CSV</a></div></div>
-<figure class="modelpic compact"><figcaption>Model comparison</figcaption>
-<div class="single muscle"><svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M1 16h3l2-6 3 11 2-14 3 17 3-21 3 25 3-18 3 11 2-5h3"/></svg><b>6-channel sEMG</b><span>500 × 6 · 250 ms</span></div><svg class="junction reverse" viewBox="0 0 300 26" preserveAspectRatio="none" aria-hidden="true"><path d="M75 0v5q0 8 8 8h134q8 0 8-8V0M150 13v12" fill="none" stroke="currentColor" stroke-width="1.5" vector-effect="non-scaling-stroke"/></svg>
-<div class="lanes">
-<div class="n2"><b>CNN</b><span>Local patterns</span></div>
-<div class="n3"><b>GRU</b><span>Temporal patterns</span></div></div><svg class="junction" viewBox="0 0 300 26" preserveAspectRatio="none" aria-hidden="true"><path d="M75 0v5q0 8 8 8h134q8 0 8-8V0M150 13v12" fill="none" stroke="currentColor" stroke-width="1.5" vector-effect="non-scaling-stroke"/></svg>
-<div class="join">With or without self-attention</div>
-<div class="output">↓ &nbsp; Four gesture probabilities</div>
-</figure></div>
-<details><summary>Study design and limitations</summary>
-<p>We trained on the first three trials per person and tested on the fourth. The simulations change muscle signals recorded from healthy participants. Performance under natural fatigue, for new users or in clinical settings remains untested.</p>
-</details>
-<details><summary>IEEE citation</summary>
-<p class="citation"><strong>A. Bagheri Tirtashi</strong> and M. Jahed, “Fatigue-Resistant s-EMG Hand Gesture Recognition with Lightweight Recurrent–Attention Networks,” in <em>Proc. 34th International Conference on Electrical Engineering (ICEE)</em>, 2026, doi: 10.1109/ICEE70628.2026.11710601.</p>
+<p class="authors"><strong>Aliasghar Bagheri Tirtashi</strong> and Mehran Jahed</p>
+<p>A GRU with attention retained more accuracy than a CNN with attention when I shifted muscle signals toward lower frequencies.</p>
+<div class="entrylinks">
+<a href="https://ieeexplore.ieee.org/abstract/document/11710601" class="publisher" target="_blank" rel="noopener noreferrer">IEEE Xplore <svg class="icon out" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<a href="projects.html#research-2" aria-label="Research details · ICEE 2026">Research details</a>
+<details class="disclosure"><summary>Cite</summary>
+<div class="expanded citations"><h3>IEEE</h3>
+<p class="citation"><strong>A. Bagheri Tirtashi</strong> and M. Jahed, “Fatigue-Resistant s-EMG Hand Gesture Recognition with Lightweight Recurrent–Attention Networks,” in <em>Proc. 34th International Conference on Electrical Engineering (ICEE)</em>, 2026, doi: <a href="https://doi.org/10.1109/ICEE70628.2026.11710601">10.1109/ICEE70628.2026.11710601</a>.</p>
 <button class="copy"><svg class="icon copy" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 9h11v12H9ZM5 16H4V3h11v2"/></svg> Copy citation</button>
-</details>
-<details><summary>BibTeX</summary><pre class="citation">@inproceedings{BagheriTirtashi2026ICEE,
+<h3>BibTeX</h3>
+<pre class="citation">@inproceedings{BagheriTirtashi2026ICEE,
   author = {Bagheri Tirtashi, Aliasghar and Jahed, Mehran},
   title = {{Fatigue-Resistant s-EMG Hand Gesture Recognition with Lightweight Recurrent--Attention Networks}},
   booktitle = {34th International Conference on Electrical Engineering (ICEE)},
@@ -74,38 +58,21 @@
   doi = {10.1109/ICEE70628.2026.11710601}
 }</pre>
 <button class="copy"><svg class="icon copy" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 9h11v12H9ZM5 16H4V3h11v2"/></svg> Copy BibTeX</button>
-</details>
-</article>
-<article class="paper" id="paper-icbme">
-<div class="tag">ICBME 2026 · Accepted, awaiting publication</div>
+</div></details></div></article>
+<article class="entry publication" id="paper-icbme">
+<div class="tag">ICBME 2026 · Accepted for publication</div>
 <h2>Robust EEG–sEMG Fusion for Hand Gesture Recognition Using Cross-Attention</h2>
-<p class="byline"><strong>Aliasghar Bagheri Tirtashi</strong> and Mehran Jahed · 33rd International Conference on Biomedical Engineering</p>
-<div class="split">
-<div>
-<div class="actions"><a href="projects.html#research-1" class="button">View study</a><a href="https://github.com/aliasgharbagheri2079/aliasgharbagheri2079.github.io/tree/main/eeg-emg-cross-attention" class="" target="_blank" rel="noopener noreferrer">Example code <svg class="icon out" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
-<h3>Study summary</h3>
-<p>We paired scalp EEG with forearm muscle signals to classify four gestures. Cross-attention achieved 92.45% accuracy on clean held-out trials and 78.05% when muscle signal amplitude fell by 80%. The self-attention model using the same two signals scored 72.50% at that level.</p>
-<p><strong>My contribution</strong> · I designed the recording protocol, collected synchronized signals, selected channels and built the fusion model. I evaluated the models and wrote the manuscript.</p>
-<div class="actions"><a href="projects.html#results-1" class="action">Compare results<svg class="icon arrow" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a><a href="icbme-results.csv" class="">Results CSV</a></div></div>
-<figure class="modelpic compact"><figcaption>Signal fusion</figcaption>
-<div class="lanes">
-<div class="n0"><svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M1 18h3l3-4 3 6 3-15 4 21 3-13 3 5h7"/></svg><b>EEG</b><span>1,024 × 3 samples</span></div>
-<div class="n1"><svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M1 16h3l2-6 3 11 2-14 3 17 3-21 3 25 3-18 3 11 2-5h3"/></svg><b>sEMG</b><span>1,024 × 3 samples</span></div></div>
-<div class="leads" aria-hidden="true"><i></i><i></i></div>
-<div class="lanes">
-<div class="n2"><b>CNN + self-attention</b><span>EEG queries</span></div>
-<div class="n3"><b>CNN + self-attention</b><span>sEMG keys and values</span></div></div><svg class="junction" viewBox="0 0 300 26" preserveAspectRatio="none" aria-hidden="true"><path d="M75 0v5q0 8 8 8h134q8 0 8-8V0M150 13v12" fill="none" stroke="currentColor" stroke-width="1.5" vector-effect="non-scaling-stroke"/></svg>
-<div class="join">Cross-attention</div>
-<div class="output">↓ &nbsp; Four gesture probabilities</div>
-</figure></div>
-<details><summary>Study design and limitations</summary>
-<p>We trained on the first three trials per person and tested on the fourth. The simulations change muscle signals recorded from healthy participants. Performance under natural fatigue, for new users or in clinical settings remains untested.</p>
-</details>
-<details><summary>IEEE citation</summary>
+<p class="authors"><strong>Aliasghar Bagheri Tirtashi</strong> and Mehran Jahed</p>
+<p>I combined EEG and sEMG using cross-attention to improve gesture recognition when the muscle signal was artificially weakened.</p>
+<div class="entrylinks">
+
+<a href="projects.html#research-1" aria-label="Research details · ICBME 2026">Research details</a>
+<details class="disclosure"><summary>Cite</summary>
+<div class="expanded citations"><h3>IEEE</h3>
 <p class="citation"><strong>A. Bagheri Tirtashi</strong> and M. Jahed, “Robust EEG–sEMG Fusion for Hand Gesture Recognition Using Cross-Attention,” <em>33rd International Conference on Biomedical Engineering (ICBME)</em>, 2026, accepted for publication.</p>
 <button class="copy"><svg class="icon copy" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 9h11v12H9ZM5 16H4V3h11v2"/></svg> Copy citation</button>
-</details>
-<details><summary>BibTeX</summary><pre class="citation">@inproceedings{BagheriTirtashi2026ICBME,
+<h3>BibTeX</h3>
+<pre class="citation">@inproceedings{BagheriTirtashi2026ICBME,
   author = {Bagheri Tirtashi, Aliasghar and Jahed, Mehran},
   title = {{Robust EEG--sEMG Fusion for Hand Gesture Recognition Using Cross-Attention}},
   booktitle = {33rd International Conference on Biomedical Engineering (ICBME)},
@@ -113,8 +80,7 @@
   note = {Accepted for publication}
 }</pre>
 <button class="copy"><svg class="icon copy" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 9h11v12H9ZM5 16H4V3h11v2"/></svg> Copy BibTeX</button>
-</details>
-</article>
+</div></details></div></article>
 </main>
 <a class="to-top" hidden aria-label="Back to top" href="#top"><svg class="icon up" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-6 6 6-6 6 6"/></svg></a>
 <footer>
